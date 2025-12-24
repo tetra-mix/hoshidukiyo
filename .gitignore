@@ -43,3 +43,5 @@ fp-info-cache
 *seeds/
 *build/
 *.zip
+
+*/production/*

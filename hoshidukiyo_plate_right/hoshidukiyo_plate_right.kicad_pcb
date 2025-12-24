@@ -1,0 +1,5916 @@
+(kicad_pcb
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(general
+		(thickness 1.6)
+		(legacy_teardrops no)
+	)
+	(paper "A4")
+	(layers
+		(0 "F.Cu" signal)
+		(2 "B.Cu" signal)
+		(9 "F.Adhes" user "F.Adhesive")
+		(11 "B.Adhes" user "B.Adhesive")
+		(13 "F.Paste" user)
+		(15 "B.Paste" user)
+		(5 "F.SilkS" user "F.Silkscreen")
+		(7 "B.SilkS" user "B.Silkscreen")
+		(1 "F.Mask" user)
+		(3 "B.Mask" user)
+		(17 "Dwgs.User" user "User.Drawings")
+		(19 "Cmts.User" user "User.Comments")
+		(21 "Eco1.User" user "User.Eco1")
+		(23 "Eco2.User" user "User.Eco2")
+		(25 "Edge.Cuts" user)
+		(27 "Margin" user)
+		(31 "F.CrtYd" user "F.Courtyard")
+		(29 "B.CrtYd" user "B.Courtyard")
+		(35 "F.Fab" user)
+		(33 "B.Fab" user)
+		(39 "User.1" user)
+		(41 "User.2" user)
+		(43 "User.3" user)
+		(45 "User.4" user)
+		(47 "User.5" user)
+		(49 "User.6" user)
+		(51 "User.7" user)
+		(53 "User.8" user)
+		(55 "User.9" user)
+	)
+	(setup
+		(pad_to_mask_clearance 0)
+		(allow_soldermask_bridges_in_footprints no)
+		(tenting front back)
+		(pcbplotparams
+			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(plot_on_all_layers_selection 0x00000000_00000000_00000000_0200a0af)
+			(disableapertmacros no)
+			(usegerberextensions yes)
+			(usegerberattributes no)
+			(usegerberadvancedattributes yes)
+			(creategerberjobfile yes)
+			(dashed_line_dash_ratio 12.000000)
+			(dashed_line_gap_ratio 3.000000)
+			(svgprecision 4)
+			(plotframeref no)
+			(mode 1)
+			(useauxorigin no)
+			(hpglpennumber 1)
+			(hpglpenspeed 20)
+			(hpglpendiameter 15.000000)
+			(pdf_front_fp_property_popups yes)
+			(pdf_back_fp_property_popups yes)
+			(pdf_metadata yes)
+			(pdf_single_document no)
+			(dxfpolygonmode yes)
+			(dxfimperialunits yes)
+			(dxfusepcbnewfont yes)
+			(psnegative no)
+			(psa4output no)
+			(plot_black_and_white yes)
+			(sketchpadsonfab no)
+			(plotpadnumbers no)
+			(hidednponfab no)
+			(sketchdnponfab yes)
+			(crossoutdnponfab yes)
+			(subtractmaskfromsilk no)
+			(outputformat 1)
+			(mirror no)
+			(drillshape 0)
+			(scaleselection 1)
+			(outputdirectory "seeds/")
+		)
+	)
+	(net 0 "")
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
+		(layer "F.Cu")
+		(uuid "145b6ede-1c64-48cc-9374-2aa5a9cd2b69")
+		(at 198.374 122.428)
+		(descr "Mounting Hole 2.2mm, no annular, M2")
+		(tags "mounting hole 2.2mm no annular m2")
+		(property "Reference" "H25"
+			(at 0 -3.2 0)
+			(layer "F.SilkS")
+			(uuid "61035e71-313f-4fb4-8df9-3a0f38cde985")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 3.2 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8ae25db5-ea49-40fb-89d0-b70b020dd68d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "856c8931-7d3d-49c5-aba3-2303a1bcb98b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bf85907d-7454-4daf-9600-e3a1e63608a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "MountingHole*")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_right.kicad_sch")
+		(attr exclude_from_pos_files)
+		(fp_circle
+			(center 0 0)
+			(end 2.2 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "b1006f2d-f3dc-4ca0-a5ff-7fb27d7180c6")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.45 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "4b2631fa-7d62-4708-83b8-eea813fc032c")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "8283bf1a-768d-4f90-bc79-6bd92719aa1f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "0a8a0db7-5f7d-4431-b204-317b842b02b3")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
+		(layer "F.Cu")
+		(uuid "519cabc8-3ef0-4166-8339-bf560b51817b")
+		(at 38.354 46.736)
+		(descr "Mounting Hole 2.2mm, no annular, M2")
+		(tags "mounting hole 2.2mm no annular m2")
+		(property "Reference" "H23"
+			(at 0 -3.2 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3b4fcbc5-db37-4bc5-b6d5-22d264db59f2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 3.2 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "388c78c3-7677-4655-b77b-dbaf95cef76f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a22ea395-fa7d-47d9-92f3-6194cce17990")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3adf5763-e148-4cea-b884-f26eb6d251c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "MountingHole*")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_right.kicad_sch")
+		(attr exclude_from_pos_files)
+		(fp_circle
+			(center 0 0)
+			(end 2.2 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "04750b76-1014-49a5-8255-e99ef38cb80a")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.45 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "f465def9-4c75-46bb-8573-0e5c0294e505")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "033091fe-bc85-4f8c-b937-c4c38433499a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "8217721a-da12-43dc-b5f7-f56b5c62d643")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
+		(layer "F.Cu")
+		(uuid "51eec085-860f-4ba8-bcc4-c9032834c84d")
+		(at 198.55 46.975)
+		(descr "Mounting Hole 2.2mm, no annular, M2")
+		(tags "mounting hole 2.2mm no annular m2")
+		(property "Reference" "H24"
+			(at 0 -3.2 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "dee08ed6-0613-4683-a878-f20ddb06ab7c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 3.2 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23f4db99-dfe3-4ee1-ba5b-e1e69fc96a95")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "237a675e-4642-48cf-84b3-2018b972d6e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b33de39-e6bf-4f90-875f-e243b0275efe")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "MountingHole*")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_right.kicad_sch")
+		(attr exclude_from_pos_files)
+		(fp_circle
+			(center 0 0)
+			(end 2.2 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "2076a67a-6e15-4b3e-8c69-67fb19bc750b")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.45 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "24514f94-f43e-4d57-8191-f83a563caca6")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "55e2aacc-72ea-4c51-9d77-b8340267abf6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "62a2ae3d-0c03-42d0-9915-a207cc7cc7b2")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
+		(layer "F.Cu")
+		(uuid "8f3d647a-3bff-4908-88e2-643d0b007609")
+		(at 92.71 143.002)
+		(descr "Mounting Hole 2.2mm, M2, no annular, generated by kicad-footprint-generator mountinghole.py")
+		(tags "mountinghole M2")
+		(property "Reference" "H27"
+			(at 0 -3.15 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "699f5028-09bc-4761-ab73-13537ca0002b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 3.15 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99597892-8f7c-41e8-902a-72a533359520")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a055ece4-7bac-45c0-bcbf-4966b54b4a27")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "58928210-beb5-43ad-a134-17ddfc8d5f3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "MountingHole*")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_right.kicad_sch")
+		(attr exclude_from_pos_files)
+		(fp_circle
+			(center 0 0)
+			(end 2.2 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "f1d58623-bcee-4bac-b01a-5d8b98050e0f")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.45 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "4980a7b9-8b8a-4120-9ff7-190d57a78f7c")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "98f3cde2-a79a-4622-bf61-0d023871da9b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "1736eda6-b23e-4f8e-8a10-b3aef5d9e2d0")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
+		(layer "F.Cu")
+		(uuid "dcc8e69c-08fc-48ee-b327-946a57f30187")
+		(at 54.356 140.982)
+		(descr "Mounting Hole 2.2mm, no annular, M2")
+		(tags "mounting hole 2.2mm no annular m2")
+		(property "Reference" "H22"
+			(at 0 -3.2 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "fc934552-cee6-48b8-a86a-a44d1bd19516")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 3.2 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3706944e-64ed-4ad3-96f5-ec3c915d93db")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fd7981bd-0d81-43fb-8c45-dd343445e72f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60b7c3f2-f5a3-4115-89cb-870b33b2561d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "MountingHole*")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_right.kicad_sch")
+		(attr exclude_from_pos_files)
+		(fp_circle
+			(center 0 0)
+			(end 2.2 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "c296b208-e344-4f7d-9722-3f219459d107")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.45 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "9a670200-844e-4d79-ab08-23f7478794b9")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "eb5f7f94-faf2-4d63-8253-d1ebdcfaef2e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "f5b5239a-7ea4-48c2-9d00-70a96ca851f7")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "140777c0-ed43-49fc-b1ee-939042f5da49")
+		(at 171.564284 95.25 180)
+		(property "Reference" "SW23"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "a15c6466-780f-4889-8763-8f7086476afd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4c2b4c14-cd65-40f5-af9e-1f7a97e98829")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ea673ef6-1664-4ecd-b297-e50b9f7779ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2ac4b16b-5732-4dc8-9184-4f82cada236c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/584b93cf-3cb4-4129-8bd6-d7613fd81def")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "a0717db5-cc71-4c01-b895-788421047747")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "59fa78e5-a2e7-4e81-9f39-598fdd323956")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "87ca0145-a806-442f-a14d-e9dbdc5d1e9b")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "eff57ac0-ad22-4a51-812a-e74c62552d36")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "5f60c17a-d6d9-4932-be71-f37d5c61f34f")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "44df86d9-2db1-408a-b5e8-f5a7d693d0a9")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "f255efa5-bed4-475f-b444-55d53c564b8c")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "5b5152a8-a79d-4115-b13a-36886d2c3347")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "155820c8-f626-4794-bc4d-273b576e2ac0")
+		(at 171.377426 116.586 180)
+		(property "Reference" "SW31"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "cbff2376-550b-4cc2-85e0-02dc49a3a8d5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b9d7a42c-50c7-4f76-a9a0-e92a2785c7d6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c4b13881-a4e9-454f-914c-28e21b1254ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "375f9ea7-f391-453c-b451-4283d3597f06")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/4a3d8c5e-8151-4921-aeec-75fc348a040f")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "49d6f061-13f6-43b8-90c0-5ffb00f7a38b")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "b24b739c-ef89-4b0d-a3be-b1deebb27ea2")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "8657b689-2f68-4e27-9230-ea3e03c8beeb")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "b176ce3b-4b1d-4f0e-b808-86244cb89b94")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "16102b34-34f3-4be7-a7ae-ec463a022733")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "888c18ab-426d-4087-a59d-91f28620116e")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "6c2f36e8-2401-482a-91f7-92d6d338419e")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "9f497c1c-d769-4caf-9d87-60c6fe6ebc92")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "15c2268d-ff04-48e8-bd80-8f0c3e6b69ea")
+		(at 44.45 95.25 180)
+		(property "Reference" "SW17"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "08b32ecd-6060-4558-87d5-8f01543a2f0c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "89f11bcc-289d-4360-8da1-6c0facace05d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e0c7395d-e982-4a30-8502-8d4717b6645c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cd162b28-d0af-4715-81c4-dbbd95d7c86c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/a45e6103-bb60-4373-ba68-013e695ef0c1")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "7ddd06d6-bbb1-457a-823c-e375e6f87ba9")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "5597306d-d377-4c20-a1c0-cb260ff6e093")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "9d1b7844-157b-4c8b-b69b-16adca7364e0")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "e6420b27-330d-434d-bbeb-20f9e6c2d57d")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "7189d667-caba-403b-8cf1-e9b861baeb91")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "506eed3c-8bad-475a-8767-14f6c7cec437")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "ba6a2a95-9f26-49db-bb14-94cc5a6c8a25")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "a86ecab4-0bcc-448a-b96a-d87bc03c1c24")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "19d6377c-c7f7-4056-bae4-e19d422d8c78")
+		(at 150.404285 52.578 180)
+		(property "Reference" "SW6"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "e1d9c3b6-af35-478e-902c-75bd99030367")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d49c8c99-10f1-4f1b-845f-41e28efafc7e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "dae984a6-fc8b-4a1b-b182-8e17366b0289")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6a40f20b-a376-4bee-8f5f-4d3bfb461269")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/ba74acbc-9754-4385-8eb6-a4a297932a77")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "24c05b17-d215-4347-9e28-b4921942d0f4")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "859b43e7-8905-475e-85a6-a8fef4c5a386")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "68dcd4b7-b4cf-416d-aaef-a8fb7bb38353")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "0012cbe3-ad7f-40c4-a1cf-05f38e237ae4")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "5a5263ca-5cb6-4bfe-8051-95e507971fec")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "c34dcb12-d31a-4b50-b6e4-f4305ed84d08")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "98fd3984-03bc-4ba0-ac7a-bc02a8ad0770")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "97e7873c-0d07-49f8-b98a-6dfde5077beb")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "1dd5689e-cab7-40ec-8236-3ae650721359")
+		(at 65.640857 47.378 180)
+		(property "Reference" "SW2"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "8da4bf1a-0f39-4370-9db7-ec08076121d0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4c7ac6af-842f-4c1a-acf2-e78019b79c4e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "26393f43-0e7e-4793-90d6-d1e2910db80f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9e96edbf-7c6c-4f33-be53-52c32637a32f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/eb28b20d-290e-4431-abdd-85d7e126f45a")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "8c44018a-16ec-4ee3-85b4-39187dc692cb")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "4c1edac0-a7ec-41b7-bb54-ba04ad9f7728")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "3754c16e-1942-46fd-b68d-afd20d21de09")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "6831f08b-1234-4ac2-a44c-481e3573a4c5")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "8a180424-fcc6-490f-8a1c-fef52b2c9c2d")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "ce6367ca-9605-4224-a306-56bf362a5db0")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "b005fd1f-3dfd-4b30-a07b-b2cb0b554251")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "b543276d-fc7d-4c5b-9505-350f25876e3d")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "2178f9e8-00ef-4141-9f50-aab3638246fc")
+		(at 86.831714 84.97 180)
+		(property "Reference" "SW19"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "8e88a0bc-dfed-41b1-9412-6564ffcebc8c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bcdbcd6b-6fff-421f-8385-22fccc81bf25")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f8294a0b-c10d-454c-9a9f-eed45e0e0132")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f4621628-38ad-4049-9086-db03708b862a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/c4e22447-9761-484c-bd72-a2e6e3ffae0f")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "0b08898c-5090-4f49-b851-f2df79b5bb4f")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "141fb019-09ef-47ce-83e6-80c08eae0b87")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "5328d09b-a238-4ea4-84d4-1f89e3b5c79b")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "fff2d93c-57f2-41e0-88b4-d95d7f6adcf3")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "ff2d80c5-54fe-4c3a-82a9-15f473e823b8")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "86724cb1-5bab-4685-9d29-e1243d9b3c02")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "13e24aa6-875e-47aa-829a-c64ce19a59cf")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "4fabbf86-6e53-4682-a4eb-f374d7f2791d")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "22079de2-f71e-4ab5-85a6-f6142ca48dee")
+		(at 65.640857 68.714 180)
+		(property "Reference" "SW10"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "abfc5b68-2b3f-4d0f-928a-0c8b498b8e8e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "55b61553-055a-4389-bd08-1487961ffb86")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "37954960-c02f-4d43-a1cc-d1c6d62ac09c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "58116c8d-7a54-4d88-802d-34871066dd3c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/decd3620-50b4-4c13-aa30-9054cb0a28a9")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "39a02af2-1b23-424b-a55c-6f124c5eb4b1")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "b2cb7805-6be9-4d07-b3d7-1ad05a9cd008")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "f02ae583-6cb8-46f2-927d-3696357c039a")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "811f202c-8fc0-4c2d-b590-1354cced7a4d")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "b6f67167-9472-42a2-965d-a7a5335e3c5d")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "f0dd4436-a391-469d-a925-ac04747060a7")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "1c76c6b1-a8fa-4fb7-863e-06b6b013bbac")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "830f9bae-7435-4c20-9029-95a9171cfec2")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "22c2c96e-b860-42c1-aa45-d7659accbd65")
+		(at 129.192856 95.25 180)
+		(property "Reference" "SW21"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "b766ab0a-c3cb-4648-9070-c3dd92549027")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fb14de76-00ac-4269-abcc-33aa9fe64554")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1d86fdac-afd4-485f-967b-4b023327f39e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ab53f979-fc3e-46bb-a88d-0923a5d0f71f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/9aae5788-eb92-404f-9d36-eb9cddaad2f1")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "7ba7d274-9894-49da-b449-0c54485c2ef6")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "5d3da818-2fa7-4983-9464-c3561dbc00e8")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "63a5421d-9ccf-449d-93a8-70b1dc983c16")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "a529720f-175d-4cfe-8610-49dda1f9c176")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "b04998ea-5af0-4b6d-9182-d033b1732988")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "4f215ed6-1165-49c5-837f-23a649eff8ab")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "6da01b84-bf5a-46f2-9c9b-10f9f33c6174")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "012e6058-268b-4da6-b030-82bf581bc822")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "296e5069-aec3-42eb-963b-3bee3e6c6db6")
+		(at 86.831714 106.306 180)
+		(property "Reference" "SW27"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "2033d30c-ed4d-498c-bcba-c12a5b0695c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "946e7005-f48e-4972-928c-fe4074945906")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "506ffa12-bf9d-4c79-9399-a12c741f4498")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e734d852-bb35-4d46-ac0a-48297563eb3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/3270f19a-d955-4e3d-9dcf-ea36e3cb60af")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "c070a298-204c-4b77-a6c1-ed754120cb6c")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "cc07795b-0d09-4d8f-90c8-6eeb2d817147")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "4b43e6bb-096c-45f4-988e-7d7c8ae78cd1")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "558bf0ee-b140-40ad-8fea-64624a8756bb")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "4b826ca0-d20a-49ab-9edb-9fcf824ebd2f")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "14312d19-a387-46b6-87cf-2f1581ffb7fd")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "d000e7f7-235f-400f-9d80-695566dcdd75")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "c4c1fa9f-2cc0-4ee4-83f1-108595041213")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "2b4166de-118d-4928-8025-e256753458ed")
+		(at 65.604571 111.386 180)
+		(property "Reference" "SW26"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "a653f9e5-0adc-442d-a197-9dca8370a14b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d34a7788-d219-4c63-8865-194307db70c5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "438c1a21-aea9-4f00-97d7-26f202e30ed8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0971fae2-e628-49f3-83c6-5918d3080125")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/9e547b8b-b4dd-4cbd-a5de-f4c1e8290252")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "f5193afa-5012-46ca-b0ab-0581f51efd9f")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "012a2a86-92cb-4e1b-a1f0-473a880d2eea")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "82e81f65-6b72-479e-ac9e-f5cb263249a1")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "93e2d807-9457-4fe5-b152-3c0e8fba4569")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "85c3fd7b-c5cf-4324-a9ac-dda92f29ba37")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "882e7754-f777-48ec-b8b5-39d09f713f71")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "3d07e7fa-ac8b-4fba-a6ae-35ca4ce2020c")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "c5196890-fbee-4fa8-9d6a-4566782e49d4")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "35fbe0f8-f831-4205-b765-3794a1cc37cb")
+		(at 150.222855 116.586 180)
+		(property "Reference" "SW30"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "e51d195a-eadc-488e-a0ba-31270badc818")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8b786ecc-fa0f-4129-b9f8-f268b3736009")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f177c544-464c-4e79-b50a-c6b396773e4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ec2a7c7b-bb4d-4db7-bdbd-323c51301c8c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/65f56486-e412-4abe-940d-f09a63632614")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "e23001b5-326e-46f3-bd0d-e8c712bb7366")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "06ee86d4-225e-4885-a18e-2f923abe546c")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "f4fc6769-e7f0-4d61-b678-4c08c30e490b")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "f276412e-9b85-402f-ae7d-f6d55b0ee0cf")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "082136f5-1568-48ad-8f9e-39412aef425f")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "46cbf761-e8f9-4484-8947-06b252a83f14")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "6ca64fb8-b7e3-44e6-b123-0965bcfc22e1")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "07bed92f-874a-49ae-8cb0-931e4b23f992")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "3a0ea764-e4a7-4d7e-a20a-89a9eeed8cd3")
+		(at 86.831714 42.298 180)
+		(property "Reference" "SW3"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "77902dd0-635c-40ce-add4-f4cdd580a7b2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9173795d-1c63-44cc-85b3-a46905136bf8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e48640e6-73fa-4292-9b9e-45544c3f2255")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b3a4596c-d4c7-4d46-b825-3e7564c8bc18")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/f47ac4f5-aee7-4fc9-8219-4c3b5db71582")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "c721c714-1e2b-4c51-8224-00e2f997c49c")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "9b489bbc-80d6-4960-9a28-c0f5db0be553")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "267d867a-7000-4f2e-9eeb-a11a9852701d")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "872346e8-dd0d-4b3f-964d-6e72dede1b75")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "63652d9f-b7f8-4b88-8f10-3c706c5d4c93")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "4c611a7b-b45b-4046-a293-23bea19c9fc6")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "87514678-c124-4b03-af67-6d9389a650c3")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "21ef7fc8-ceda-4456-b365-51d33c203402")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "3b4e07e7-caab-4efb-9a09-c939afe23032")
+		(at 44.45 116.713 180)
+		(property "Reference" "SW25"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "f89ca1c3-4f2f-4a8b-8857-ca9eb011540c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "62f51efb-69e3-4565-bcf2-7e4d96cfcae8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "590e00f1-d2fd-4659-a8e8-be05d0b3825d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f1ffbc69-861c-4ac1-b32f-aa45ce958302")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/1d535a64-4856-484b-b413-bd77062a45c2")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "f046cf3b-7b85-4bac-bc0f-af2360e138a4")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "143c19e1-6448-4924-ba30-599724d38748")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "d284b107-0b06-4d26-8c31-c51c9bd340a5")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "e64e1b76-6cd5-4707-9a8a-47bad0c4c80c")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "0506d48f-3d8c-4228-b966-898b8e409d5c")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "0a853465-8549-4e9a-85b6-631596f2ac01")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "59c4df34-233c-402d-a9f8-aaeae812f2eb")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "32cb4f5e-5242-4668-b517-f00429b4f0a6")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "3e2d4639-2492-40ea-889f-1036b54e15fe")
+		(at 150.404285 73.914 180)
+		(property "Reference" "SW14"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "3f1bb26c-6cd7-4565-9834-1c74896a540d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "87786b09-fde0-4b52-a2c0-09f4eea50f7b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b4f7899b-d728-4b33-a8b4-be887a61b4f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c52de08a-69cd-466d-b34c-6affc3719c0a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/8cd2818e-d0e9-4397-8b0c-d9df80a4cac7")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "f34a080e-3876-4ba7-b8c5-4e2dd963d207")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "b01883f9-1e52-4810-a790-ab7d205d3baf")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "26039e95-d608-47c9-b38f-0ce8eca67b0c")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "c1cbdab8-ea53-4b39-b81f-a9a1d44e0119")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "15e88fa0-0d33-4051-a528-8d30a27c2a13")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "5bec09bf-aecf-4d01-b501-2102c0134962")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "68011740-7532-4188-9362-c53171e50e70")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "8eee8a93-b379-4a13-b9a5-28e99d74f43f")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "421ff571-ade8-4bbe-9c77-83768f048b59")
+		(at 86.831714 137.16 180)
+		(property "Reference" "SW35"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "a2c6477d-7fc1-4ec2-8f25-7b5433adfbfc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f49c3e48-35e9-4188-b3ec-6d556c2b64ef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a95aec8c-640b-44c3-8c67-4f1b1428eea3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fd55bc08-7eda-4408-a32e-c3b2f92524ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/b2e5352d-fb07-4a41-b588-9d2ee0854883")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "7f75f134-b121-4d8d-a395-8424ffd96e82")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "5a3a5ba3-7400-4459-b78b-8b3af5a4d181")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "0686b286-ebb5-4fd1-a521-f0b5b42f9d99")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "8a573dd6-8a0d-434b-acbc-a23c00c7354d")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "fbc67622-d049-4471-8277-047cd759391b")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "122bc877-ba30-4e36-a8ae-6bb187aea06a")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "399bf4fb-07a7-4771-92f7-aaf69d572d33")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "3b474f44-80d7-4fd8-99fc-49ee3a803b83")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "55ea09c5-1669-4f82-8204-f974d923a832")
+		(at 192.786 73.914 180)
+		(property "Reference" "SW16"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "a9f638e3-721a-43b3-8f60-4819a235f7da")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b4afb16a-f4f3-4f52-abeb-ee881169dce6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f85dfd6d-bff9-4cca-a095-0b47124da16b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "718f0db7-221e-41c2-8a0f-8d997d4b0314")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/a7681282-967c-4487-8882-8e339dec946f")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "b251f321-d2d3-42c9-8df1-6494f4cdf857")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "e219a3f5-b9b9-4c22-91da-1ac700dedfb5")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "3447e5af-e53a-4636-b183-61de764e82e1")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "7c584036-e1a0-494d-9ce1-0af48679209e")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "80ad727d-2b3b-4215-8a80-faf5c6c14256")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "43d6fee9-1be0-400a-adf1-21033881d7c9")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "e6e38a5b-7cd6-4a11-85d0-4769b2d67d97")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "b3d60dd6-7924-4398-af39-740935b46f74")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "611fe498-56bc-4718-9ef7-59e3d2f90219")
+		(at 65.635714 90.05 180)
+		(property "Reference" "SW18"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "50250184-8c31-4e05-94b9-b9669d5d3251")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "288199e1-0051-4e9a-89b9-2f9792531c67")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bb4c12f7-d0df-4a73-be1d-3a9bc8a7c269")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f82957b3-9ffc-46ca-bd7b-ee7e12894249")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/62a2f643-c6cc-4588-9d62-43e0f906fd65")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "bd6608ba-a109-40bd-8e61-2f836f022b68")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "9df1fc61-0796-4ce7-8248-39b2ad112bc1")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "3b6e88a1-b2db-414c-8476-88016c3e2127")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "f9e19727-0416-4012-97d1-934afc306cc0")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "757db7fe-6bd6-422e-b1f8-0258151ac989")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "07ee0018-cf83-4c51-bad8-b8605fc96b70")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "d58191a1-73eb-4754-a237-944a8e128ba1")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "6bb4edeb-0086-424f-a1d7-39441e1ef3f5")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "70d3d167-fcbe-4955-b8e3-9e01825d5b07")
+		(at 108.007142 90.05 180)
+		(property "Reference" "SW20"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "810f5149-e2a5-4327-a419-69c5fa66562f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1882c1f2-d5fb-4f2e-85d5-db58738a175c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e61d2f02-c8f3-4e60-a51a-5047e46e894b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "033e8179-404d-47de-b701-d5e415347a07")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/484f678a-7282-46a5-9c2c-d05e47598310")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "4663eb1f-e84f-46db-a661-3f8e6d50ee74")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "7e6eb42d-08a4-4599-af97-3372aecb2fee")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "7adcdc48-4560-46a9-8940-628ea8ea57c1")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "5b605d52-9bc5-4af0-8957-462d32417ab9")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "9e6660fa-9f86-4b80-82fa-dbefa06a4966")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "0aad7779-cd95-47bc-ac9c-5dc9985d41e1")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "db49718c-6b8d-4790-b9c1-a238a5d532b7")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "62509576-e38e-4f56-b4b0-3c59f95b8ab9")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "775100b1-7df7-4465-b0db-aa9ee57f0606")
+		(at 129.068284 116.586 180)
+		(property "Reference" "SW29"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "eef8a27d-8deb-47ed-b9e7-f0f7d66dea12")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "56f6eb6a-1a44-4f90-9829-a9017d443b99")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fa797209-14e7-4f8a-b5a7-21da4ace1ce1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "10dc55f1-0dd1-4a46-8c6f-b033df29ffcc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/38b15d90-3850-42e8-b01c-3b02a8a6b654")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "6946fda9-e48f-449e-ac1a-4f5f42a0e4c5")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "2cec392e-e901-4f6d-a0bf-e021eb15fad7")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "91787d85-199f-42ed-8c2d-44b0df9efa48")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "95a3c969-b013-4213-a5e4-eb5e192c73fd")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "84086420-2d1b-47cd-b912-5499007f855c")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "7e22223a-5190-414c-9174-cd798f26bc11")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "707ef523-e596-4e02-ae0b-643687c1a0fb")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "609c40a7-ca6e-402c-b7fd-b2d7abab248b")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "8f5822e3-9863-427f-8d10-51c83d21f4d1")
+		(at 108.022571 47.378 180)
+		(property "Reference" "SW4"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "593bccf5-7fbf-4cd2-89f5-16cd670d380d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f0131eea-fa3b-4a74-9195-12c425be2bde")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4b47eb92-6804-4190-9987-37af609aa505")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8f8e111d-1d0a-42cb-949b-492469204464")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/9f653fd2-db59-40da-a11c-0baa3adf3479")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "0350fb10-f50f-4525-8d4a-1d63c026c7ea")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "0b7868f0-43c2-4b46-b0d6-df9d0289a45c")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "fa25f6cb-0f8b-46ff-9a80-98993aab3c2f")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "d5c5223b-caa1-4a1a-a913-accabffd19cc")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "7dd25b22-df05-471e-b255-83d480c0de60")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "43acfe7f-9450-41db-9375-2d240261a92d")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "3350d2d2-9ac3-41c9-87a4-96db54b22f00")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "7a735b15-5a88-4aa7-a79b-ecf233bff7ea")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "96924d43-3bed-452f-990a-e908d92ad082")
+		(at 150.37857 95.25 180)
+		(property "Reference" "SW22"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "d06eb690-7539-43c4-9187-471756094e70")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5e37e604-a034-4294-9a02-1d41061c459f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0a24d862-b254-4e24-85e2-223e562bfba0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f51c850d-5111-46c6-a0d2-3267326d8843")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/548a9626-4a35-4465-8764-1e0dd4909255")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "25d4eb4c-1201-41bf-8518-71b95093f101")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "b7e6b732-4859-4342-93d0-08da9716799e")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "ba65d80b-b8c8-4672-85ef-b6d6e5cf2834")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "75b3330f-727a-4af3-ad7f-1993f68c0f79")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "117b6244-b6a2-4328-af50-428682e48d6d")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "f3cd500a-94f8-451f-b953-e3f3db233ee8")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "dc2a53db-5421-4cd4-aca6-43d2847dfe0e")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "42b9540a-94ad-4ccc-b05a-953c80ff5a9a")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "9807a39a-f201-4850-bb26-da3b64afad05")
+		(at 171.595142 52.578 180)
+		(property "Reference" "SW7"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "fc3295de-3d44-4a4c-8f3d-df1eab290e36")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "170330b4-7d80-4b26-99fe-4d9029676500")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4546dcaa-c431-492c-907f-8d75b46a8e4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b0f00d74-3f5c-49c6-b946-6985b77c6557")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/8e716929-e309-4da5-99b3-499a05767420")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "707ceef8-5505-4c00-8f0a-042137544198")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "d7c4b157-a334-4493-9887-4104e2fd99f5")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "e0fe9130-4063-4a51-861a-c6a22d03c786")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "5eb3c63a-0dd6-4128-af52-f00c9dcd65af")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "cdacfe55-da62-420e-baec-d97f2687581a")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "2ee0cde2-0e6e-4f3c-8147-253cb0a8b157")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "b9016d80-373d-4c04-a001-7b717b067a25")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "5a2f2f69-2480-4cd2-b484-74604e7e69c7")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "9b7c4f19-8d85-4b1f-8bad-e2b23d6fef5c")
+		(at 171.595142 73.914 180)
+		(property "Reference" "SW15"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "f0f638be-5cbd-4bfa-b70c-353d21f677d9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "37c5ac7e-1fe0-474c-ba7c-dbb052929441")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "00ba8890-645f-4734-92ad-88b196c6198e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fbeaf7cb-16e5-453a-8866-b44c6d7b6cce")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/87f2a744-1551-4d6b-b2fe-eb284294af2e")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "f3d00a48-0050-4d55-8042-3ac406d8c01a")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "a31b6e54-d124-4be4-9baf-b9e3682e072c")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "61657cf2-4928-4ab6-b2c7-228b3dfd3b50")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "1818abec-6c9a-435e-ae55-924fc167c5ae")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "95ed6eb9-af73-4d85-81df-7ece92436468")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "b03f6091-c68f-4aa5-8e6f-c07e0043a14f")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "6a77e88b-40a1-4359-b321-eefd58ef99a1")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "e99e8791-4227-4391-a5ed-78770c5e50b1")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1.5u"
+		(layer "B.Cu")
+		(uuid "a89f1156-137a-4ac2-86db-6b56c651c845")
+		(at 38.1 142.24 -165)
+		(property "Reference" "SW33"
+			(at 7.000001 -8.1 15)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "23975e81-be5b-491a-ad39-11663c2cb90c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 15)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "916757cb-7f0d-42c9-bece-1328f81c328d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 15)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "78419323-188e-425b-8cbc-0d3586c2e987")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 15)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "58aedaff-b90a-4049-b08b-83639a1d3c8f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/dd7b9070-286a-4e2f-b6ce-daa08a7e2d80")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "fa304284-0699-4938-b3ca-f0baa15dcf55")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "7133c636-8347-4810-b245-3893353e2c36")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "6a586f93-e2b8-409c-8f65-c0333acfed42")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "d325c0f9-6802-4f9d-9fb5-ab6c9376e53d")
+		)
+		(fp_line
+			(start 14.2875 9.525)
+			(end -14.2875 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "bdd04321-99f8-4305-b8c2-725148a8479b")
+		)
+		(fp_line
+			(start 14.2875 -9.525)
+			(end 14.2875 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "ebd7666c-c0d0-4d8d-9891-f26b2ae6da0d")
+		)
+		(fp_line
+			(start -14.2875 9.525)
+			(end -14.2875 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "6418cfbc-45e4-4eb9-abc1-8cc5006e9842")
+		)
+		(fp_line
+			(start -14.2875 -9.525)
+			(end 14.2875 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "a1946562-1e23-4331-b21a-58276d429cf3")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "a9de9025-7518-4ed8-a22a-6199edc67561")
+		(at 192.532 116.586 180)
+		(property "Reference" "SW32"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "8d061f79-f55f-461b-9c89-68743e5c1c7b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e3d6813e-1c51-41e3-aec5-fd096635b90c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bcb43c8b-1484-4283-a8f5-2b8665e423ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e1ab7142-55fd-4b80-9feb-f3308489fb22")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/00a2ee25-7c99-4abb-bc27-41d4fcdb5b85")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "141dc993-ae17-47c2-a446-5558968c72ec")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "f6342a55-d13a-43d2-87ac-56e5306e24f9")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "f4ffe4e8-b869-44d4-b518-3a267ce0541c")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "9e010e8b-0309-41bf-9ce7-56459ad57e4a")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "ee8e7dab-619a-4651-b800-29c7d86d2ffc")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "978f882d-87cf-41e9-a419-749c78b62296")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "e9146d32-ec88-4fa7-b02a-e0ddbc177865")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "49883032-0cf0-4e61-9b3d-60ca85a41d3c")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "ad2a4f13-aa77-498a-9a1e-2a1697047ebd")
+		(at 129.213428 52.578 180)
+		(property "Reference" "SW5"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "12b8aa01-370d-445d-81ae-2bdc92af4f3b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5cbcfbf4-2d2f-431f-af43-ed322e8535b6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f1b524dd-1e98-4e03-b150-8edf57315166")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bdff7058-b45b-448e-b1e6-75ad053732ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/a3acc922-32fe-4549-b00d-d7663f4b6717")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "ba05ee62-c2e3-4e7b-9c3b-558d55beee21")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "9a7dfb65-0c5c-4475-8049-1429a48e90df")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "9b5dc7eb-71ff-4634-a4c0-bc6b5d4cdd91")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "6aaadb67-6f3f-4b5e-b7a7-bfafe5cc6671")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "2e6da646-7d8d-495a-96a2-d16f0f252324")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "4aea35c4-529f-4b2f-a8ef-043ac12ab16e")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "77676927-ee4e-44a3-8185-f3219c770ccc")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "58ef6905-4a2e-4280-9411-dee9b7ea0eed")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "b04b67da-33b4-4abb-967e-e0f0d7bfec13")
+		(at 44.45 52.578 180)
+		(property "Reference" "SW1"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "3a9e2929-d7b3-4022-9cf4-e8ffa066d569")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1393dab2-10a9-4be9-a699-0e7e824a4d5c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c399df10-5c46-40b4-a02f-8bb35f84edbb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5c16fb62-cf5d-4ac3-938d-8ec45d0ad5f7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/4f806f20-9707-4cc5-82fc-b771093cd5f6")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "34622edc-6d4a-45dd-a6ac-5d1bf8677808")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "b19e9ec8-a66c-4a9b-976f-bc9c8923380b")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "0b067596-e67f-413d-a293-0261ad788f34")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "26967556-5cfd-4010-9e73-3995d88c7e9b")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "3ada0ff7-7311-47d6-b24d-70bbf3819f5c")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "49804b28-482b-450e-8b69-bd1f468e1970")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "84bce0ff-7e91-4f07-8118-cbb445813e9d")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "c6a5e65a-0426-431a-96e1-522f5655e55a")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "cabf0589-6b16-48a7-ad03-01e66b5a7f11")
+		(at 44.45 73.914 180)
+		(property "Reference" "SW9"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "0ed03173-9407-454e-95b6-66c72a5a1e93")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b6aacae0-6d5a-4366-ae5b-594c0082a0e7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "be2e7fc5-fedf-4375-83a1-dc359a63607d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4e71bb70-db4f-4d2d-9dcd-19112b8fa98c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/3473b989-2c9b-4cd0-97d8-631b355a64e2")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "b46f51cf-6160-49a6-9409-b180c468a9cb")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "7da6325f-ac36-4aa8-be16-3666949e8bcc")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "91202ab0-b9bb-4f41-833c-59b27c1f9b5d")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "fba29380-fd2a-45ae-a68e-2be612b2bf2c")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "01ef0468-7830-4394-b6bd-2fc0a56bffa1")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "37148549-3011-4d65-9d76-d70b89b2979d")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "565429f6-fefe-4bac-aec3-bf805c6f07d5")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "24fef837-7b71-42d8-8e27-f09adfb6b02f")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "d3ff49f9-7a09-4de9-82ab-db289d122dc9")
+		(at 107.913713 111.386 180)
+		(property "Reference" "SW28"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "6279fb90-8987-4fb1-8efe-6995644a80b5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "75641fd5-8810-45aa-af73-6047192e8464")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "554a6b88-9648-4418-858a-45c3d7b28f5d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a0bd99eb-d5e9-4809-b175-a677765d66b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/3368313b-4db6-4688-aa68-26088734bf54")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "add77101-a152-4917-9841-cba5da8998af")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "6ba89c10-f8f7-451c-a2f2-2ecc3f9c1969")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "537c518a-854a-4578-844b-83f7991d5281")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "55ba6f05-3587-4c48-998d-efe200413ec0")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "be1445ad-99c4-4b00-8628-652051d391e2")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "77257abf-f8b9-4b16-8b6a-a7370fc1924b")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "15d9c9eb-92a6-410f-94c8-51f70a5f357d")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "8fb2869d-b195-4058-91cb-8991afc6d684")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "d62e98c7-4c47-4aa1-9771-6f4004e15119")
+		(at 65.604571 137.16 180)
+		(property "Reference" "SW34"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "904c796c-4a3d-44e9-8d89-92995c63c5b9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e41f9d3e-1296-4f2e-b46b-d14568c6cea3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "24d9408c-872d-456d-8e6f-e27e81562616")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1965d934-d1dc-441a-a927-4ffb8111e526")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/f730ec5d-ea54-4d4f-acd3-3f0961e77ba8")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "0e73a43b-227a-4243-a9d4-ef429405d461")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "7d3a080a-651a-4a00-9f81-b1b4f83db834")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "e89443b7-f86e-49aa-87a4-a4d3b95eae2e")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "70c19269-f74f-4b46-acdd-210c01eb52c3")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "1ae878cb-44ca-42d0-8ce7-8681dd9c73fa")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "81fc5a4e-2210-40e6-9483-e685b58b8fa3")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "fc8482f4-f4d5-461f-98e2-d4115f0d3a70")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "ccc7564b-1b80-410e-a52f-ef264db6b979")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "d6b84a95-cf99-4800-8365-500d60c76e19")
+		(at 192.75 95.25 180)
+		(property "Reference" "SW24"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "b8e38dad-2cfc-4d6b-afdd-94a1417e3eb5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fd040e14-4d50-4d91-bda9-17f80deb2acc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6d525207-01d8-4771-9b4b-e9564311cc04")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ab5aebbb-edb1-4913-ae42-f242efc60658")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/e4270b95-c622-40be-8ad2-91d79c4befb2")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "bfc73e1f-9ec8-4b17-a0f2-861abad0b11e")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "c4b39831-6e85-4dc0-898e-5a6bbed8776b")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "467ed62b-b245-49f8-9905-ec3ee3631f09")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "5e054c74-790d-47ab-8194-89cf41e4b26c")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "e790aa83-9c37-4bf3-9b0c-8cea11e9be8b")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "028bab9f-786e-4e6b-91b2-582dd57856cc")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "a720b496-2971-4460-952d-211ebe6a0a07")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "5711e0fa-a96c-457d-a94b-4e5844005933")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "e9e1e104-55bc-4f55-97a8-f11b93f9f172")
+		(at 192.786 52.578 180)
+		(property "Reference" "SW8"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "767954ad-132c-4bd0-b854-7e4bb2819bc2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4b860bdf-afca-473e-a3b0-68d12934b1b6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1f36dbfd-32d5-41a8-a260-5962e11a9452")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f4e49ddd-e2e4-458b-8d03-5480b6b0ee12")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/12b19c1f-66be-482b-99eb-339b1daf0820")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "e81b8c14-57ea-4a5f-950b-7fa24b2518b9")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "b2eab38f-7148-46de-b9bd-daee5702b904")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "455faf06-4fb2-4505-a38e-1b3b489c243c")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "9ac3cbc1-d7ec-4502-827a-1aca7cf5d1e2")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "6a28336a-329c-4ff6-9978-359ab05f59e4")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "6662df79-00a2-4d63-8dcd-907df6ae83c8")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "027ae98f-1ed1-4118-af31-fd795903cb18")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "3af7d5b7-4279-45b7-b6fe-c3019248845f")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "eee89163-fd27-46ec-9c4c-c88fbdd38415")
+		(at 129.213428 73.914 180)
+		(property "Reference" "SW13"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "9556341e-4703-418c-abcc-20fec9ab7247")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a021e208-fff1-45b9-8be7-f5e3e05fdedc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1f42aebd-a118-4eac-8663-57a44ed5bdac")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "372e604d-5a71-4b88-8fb3-70c3b8a7603a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/b50def5c-3c61-4950-9209-9e6de7d3b9bc")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "c9356f0c-b9a8-42a8-8b84-4c74a368fafd")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "9cb86c5b-26e3-41a7-87fc-701cc6d2f73e")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "ebd10511-8691-468a-b7d2-06b891a5336c")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "735e040c-8c06-4aef-911f-9a22e6e2f1a0")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "fe60b8d4-6746-49c9-b726-57948f5ba379")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "f848486d-b030-4a17-a0d0-70ff4c7b001b")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "22b10637-4e9b-4b9b-822f-86e667ca15cb")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "6c1768bc-3bc4-4477-928e-5e3c72100efb")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "f4020a57-79b6-482e-a841-289bfc2c8281")
+		(at 86.831714 63.634 180)
+		(property "Reference" "SW11"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "f4236aa1-fabd-48b2-9c93-7455490b8ae9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4ae6846e-17e2-49b3-9a53-d7af6c1da2af")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1ef6bf22-e0cd-4986-88a4-b8a2925db0df")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "38fdc724-87b1-4396-ad69-a972a8e91917")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/7890714f-d2d8-4526-ae63-c59e06e1d2ac")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "42e0f0e2-c93d-4a13-abaa-9c99af9a0260")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "6b053183-bcf8-47e7-84fe-9c39b66bb79a")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "1d59c3dd-19ba-46b2-bd74-824a1a086aaa")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "898032e5-7faf-40d5-9d63-49fe2cd60983")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "9b976ba3-e85f-4193-b7d1-48769743eff3")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "6c49cf1d-c1b3-48ec-8011-4c5ebb251f74")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "ef963ada-9eca-43c6-bbad-61b26e78dcdf")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "0a4e3222-65e6-4d77-a2d3-ec2e5866b701")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_1u"
+		(layer "B.Cu")
+		(uuid "f6ee3c6c-5e60-4e69-8057-ea0fcdc3feb7")
+		(at 108.022571 68.714 180)
+		(property "Reference" "SW12"
+			(at 7 -8.1 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "19bf238d-9833-428f-87b7-251499a066c1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SW_PUSH"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "85257ea7-d8dc-4b56-8960-ce50469c3d11")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c384f0fd-17a1-4e24-a38a-fe0716d176da")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "dd4d3ee0-351f-41ee-8222-9e97c21a72b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/b2619056-ee55-4e30-8e7a-abb325d4d981")
+		(sheetname "/")
+		(sheetfile "hoshidukiyo_plate_right.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "116ea4f5-b336-423e-abb8-626907571ce8")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "d244af2d-8138-4be0-8cdc-9ce99cbe5abe")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "21ebf89a-17cd-400d-b7b6-422440d5e266")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "83a61f49-8e95-4cb4-aa1c-26a4625ad818")
+		)
+		(fp_line
+			(start 9.525 9.525)
+			(end -9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "334ccd99-da41-4e2f-8215-5ff58fcf79d2")
+		)
+		(fp_line
+			(start 9.525 -9.525)
+			(end 9.525 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "d7d31a7d-a97c-44c0-8e02-c248eaf7a6d6")
+		)
+		(fp_line
+			(start -9.525 9.525)
+			(end -9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "4212bb5a-b942-46ca-b98d-a82f9c796f10")
+		)
+		(fp_line
+			(start -9.525 -9.525)
+			(end 9.525 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "4a0f1ee8-293d-4789-8cc1-28ee0fcf91c5")
+		)
+		(embedded_fonts no)
+	)
+	(gr_line
+		(start 55.88 37.465)
+		(end 76.2 37.465)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "00ac2313-46f4-415d-860d-3fc2cc10cfdc")
+	)
+	(gr_arc
+		(start 97.155 127)
+		(mid 97.340987 126.550987)
+		(end 97.79 126.365)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "05d738e5-cd0a-4f51-884d-0c45a98cf27e")
+	)
+	(gr_line
+		(start 118.11 38.1)
+		(end 118.11 41.91)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "0cd904ed-d51f-4647-a4fe-e9dad891bfe7")
+	)
+	(gr_line
+		(start 118.745 42.545)
+		(end 202.565 42.545)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "0e4b0be7-88a9-4b97-a707-ab5af2b56b3b")
+	)
+	(gr_arc
+		(start 76.835 36.83)
+		(mid 76.649013 37.279013)
+		(end 76.2 37.465)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "124cdc37-26b2-4b82-afbf-b3487fca2bd8")
+	)
+	(gr_arc
+		(start 118.745 42.545)
+		(mid 118.295987 42.359013)
+		(end 118.11 41.91)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "15ece932-0ecd-40f1-96b6-ea9f8a6362a2")
+	)
+	(gr_line
+		(start 97.155 127)
+		(end 97.155 146.685)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "167bdde8-926b-41a8-88d3-870f0c918c76")
+	)
+	(gr_arc
+		(start 26.67 155.571598)
+		(mid 26.517241 155.539319)
+		(end 26.3906 155.448)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "1b556019-8ba4-4550-84d0-eb7701f56017")
+	)
+	(gr_arc
+		(start 117.475 37.465)
+		(mid 117.924013 37.650987)
+		(end 118.11 38.1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "1d604069-f266-49d1-8719-faaac0924bdb")
+	)
+	(gr_arc
+		(start 97.155 146.685)
+		(mid 96.969013 147.134013)
+		(end 96.52 147.32)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "2bec8e83-e5c9-434e-bb3c-6003f82d475e")
+	)
+	(gr_arc
+		(start 55.245 41.91)
+		(mid 55.059013 42.359012)
+		(end 54.61 42.545)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "314f66b0-749b-4912-babc-3e6337fc6453")
+	)
+	(gr_line
+		(start 34.3154 132.5118)
+		(end 21.59 135.89)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "3de4c11e-c0e6-47bb-bb35-390861d5bbea")
+	)
+	(gr_arc
+		(start 96.52 32.385)
+		(mid 96.969013 32.570987)
+		(end 97.155 33.02)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "4f3ba8fd-a1f1-4526-b98b-4eedab4a803b")
+	)
+	(gr_line
+		(start 34.29 43.18)
+		(end 34.3154 132.5118)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "53ecc71e-ed14-464a-b296-f4af91baa55d")
+	)
+	(gr_arc
+		(start 55.245 38.1)
+		(mid 55.430987 37.650987)
+		(end 55.88 37.465)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "57ad97c2-a8b9-49f6-a4f2-af33366912c9")
+	)
+	(gr_line
+		(start 203.2 43.18)
+		(end 202.565 125.73)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "62aff58a-2fcd-43ab-b332-61294bd775c5")
+	)
+	(gr_arc
+		(start 97.79 37.465)
+		(mid 97.340987 37.279013)
+		(end 97.155 36.83)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "64f265ad-acb4-4015-8ddd-c76067ed9bcb")
+	)
+	(gr_line
+		(start 96.52 147.32)
+		(end 55.245 147.955)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "74b6e4b6-86fe-42b1-8919-93789f7b97dd")
+	)
+	(gr_line
+		(start 201.93 126.365)
+		(end 97.79 126.365)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "891cf173-ebd4-4b73-a7fd-477028635aa3")
+	)
+	(gr_arc
+		(start 202.565 42.545)
+		(mid 203.014013 42.730987)
+		(end 203.2 43.18)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "986df33e-0e13-4ca5-800a-e237dc1c6731")
+	)
+	(gr_line
+		(start 97.79 37.465)
+		(end 117.475 37.465)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "9e010063-2a4b-4f89-a966-1134e59d0223")
+	)
+	(gr_arc
+		(start 202.565 125.73)
+		(mid 202.379013 126.179013)
+		(end 201.93 126.365)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "affd7021-5da5-42cb-9afe-d217a85484ce")
+	)
+	(gr_line
+		(start 76.835 33.02)
+		(end 76.835 36.83)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b0fdcf36-b9f4-47c8-8caf-f815926ca7d9")
+	)
+	(gr_line
+		(start 55.245 147.955)
+		(end 26.67 155.575)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b8c669da-57a7-43c7-ac1c-0d7f527b5fc3")
+	)
+	(gr_line
+		(start 21.3614 136.4234)
+		(end 26.3906 155.448)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "c1caedfb-7a0a-49c7-b722-751e06568dd0")
+	)
+	(gr_line
+		(start 97.155 33.02)
+		(end 97.155 36.83)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "c72746cf-38a4-4b72-bf34-2816ddec0737")
+	)
+	(gr_arc
+		(start 21.3614 136.4234)
+		(mid 21.420958 136.133239)
+		(end 21.59 135.89)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "df81f0bd-23a1-48f3-969e-a881e9e2459f")
+	)
+	(gr_arc
+		(start 76.835 33.02)
+		(mid 77.020987 32.570987)
+		(end 77.47 32.385)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "e3bd6d5f-6807-4e1c-a430-4e298471ebd2")
+	)
+	(gr_line
+		(start 55.245 38.1)
+		(end 55.245 41.91)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "e8e69ffc-b9f8-43f2-89c0-214671a81535")
+	)
+	(gr_line
+		(start 77.47 32.385)
+		(end 96.52 32.385)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "e972c049-c236-4f7f-ab17-99e5f3e960fb")
+	)
+	(gr_line
+		(start 54.61 42.545)
+		(end 34.925 42.545)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f6ee0655-89cd-47f2-bc3f-8a99c6cd9210")
+	)
+	(gr_arc
+		(start 34.29 43.18)
+		(mid 34.475987 42.730987)
+		(end 34.925 42.545)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "fcadca3d-a37b-4feb-a3f4-091becee23c7")
+	)
+	(gr_text "right vr1.0"
+		(at 81.28 124.46 0)
+		(layer "User.1")
+		(uuid "0970802c-e078-40e0-9a35-bcd28ca4f33f")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "星月夜"
+		(at 81.28 121.92 0)
+		(layer "User.1")
+		(uuid "2695950e-c37b-44c7-b6b4-badecf4c473b")
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.3)
+			)
+			(justify left bottom)
+		)
+	)
+	(embedded_fonts no)
+)
