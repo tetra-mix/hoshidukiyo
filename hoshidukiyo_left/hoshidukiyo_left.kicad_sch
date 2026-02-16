@@ -4891,7 +4891,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 41.91 139.7 0)
 			(effects
 				(font
@@ -5667,7 +5667,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 92.71 139.7 0)
 			(effects
 				(font
@@ -5733,7 +5733,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 119.38 139.7 0)
 			(effects
 				(font
@@ -5799,7 +5799,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 41.91 100.33 0)
 			(effects
 				(font
@@ -5962,7 +5962,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 144.78 139.7 0)
 			(effects
 				(font
@@ -6395,7 +6395,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 119.38 119.38 0)
 			(effects
 				(font
@@ -6589,7 +6589,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 41.91 80.01 0)
 			(effects
 				(font
@@ -6817,7 +6817,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 170.18 119.38 0)
 			(effects
 				(font
@@ -7023,7 +7023,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 68.58 119.38 0)
 			(effects
 				(font
@@ -7089,7 +7089,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 170.18 139.7 0)
 			(effects
 				(font
@@ -7302,7 +7302,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 92.71 100.33 0)
 			(effects
 				(font
@@ -7912,7 +7912,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 170.18 100.33 0)
 			(effects
 				(font
@@ -8472,7 +8472,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 144.78 119.38 0)
 			(effects
 				(font
@@ -8538,7 +8538,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 68.58 139.7 0)
 			(effects
 				(font
@@ -8702,7 +8702,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 119.38 80.01 0)
 			(effects
 				(font
@@ -8833,7 +8833,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 144.78 80.01 0)
 			(effects
 				(font
@@ -8899,7 +8899,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 41.91 119.38 0)
 			(effects
 				(font
@@ -9621,7 +9621,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 119.38 100.33 0)
 			(effects
 				(font
@@ -9687,7 +9687,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1.5u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1.5u"
 			(at 170.18 157.48 0)
 			(effects
 				(font
@@ -9819,7 +9819,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 144.78 100.33 0)
 			(effects
 				(font
@@ -10011,7 +10011,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 170.18 80.01 0)
 			(effects
 				(font
@@ -10314,7 +10314,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 92.71 119.38 0)
 			(effects
 				(font
@@ -11040,7 +11040,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 119.38 157.48 0)
 			(effects
 				(font
@@ -11169,7 +11169,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 68.58 100.33 0)
 			(effects
 				(font
@@ -11597,7 +11597,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 68.58 80.01 0)
 			(effects
 				(font
@@ -11826,7 +11826,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 92.71 74.93 0)
 			(effects
 				(font
@@ -12020,7 +12020,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 144.78 157.48 0)
 			(effects
 				(font
