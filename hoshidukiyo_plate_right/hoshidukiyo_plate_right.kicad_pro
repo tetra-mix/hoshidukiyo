@@ -191,7 +191,9 @@
       ],
       "track_widths": [
         0.0,
-        0.25
+        0.25,
+        0.3,
+        0.8
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -531,7 +533,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "../dxf/",
+      "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -671,14 +673,6 @@
       "version": 1
     },
     "net_format_name": "",
-    "ngspice": {
-      "fix_include_paths": true,
-      "meta": {
-        "version": 0
-      },
-      "model_mode": 4,
-      "workbook_filename": ""
-    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "space_save_all_events": true,

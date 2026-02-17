@@ -330,6 +330,183 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Battery_Cell"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "BT"
+				(at 2.54 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Battery_Cell"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 1.524 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 1.524 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Single-cell battery"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "battery cell"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Battery_Cell_0_1"
+				(rectangle
+					(start -2.286 1.778)
+					(end 2.286 1.524)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -1.524 1.016)
+					(end 1.524 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.778) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.762) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 3.048) (xy 1.778 3.048)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 3.556) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Battery_Cell_1_1"
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "GND_1"
 			(power)
 			(pin_names
@@ -421,6 +598,366 @@
 						(effects
 							(font
 								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GND_2"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_2_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_2_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "IchigoMintG-eagle-import:C-EUC0603"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 1.524 0.381 0)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" ""
+				(at 1.524 -4.699 0)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "IchigoMintG:C0603"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C-EUC0603_1_0"
+				(rectangle
+					(start -2.032 -1.016)
+					(end 2.032 -0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -2.032 -2.032)
+					(end 2.032 -1.524)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -0.508)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -2.032)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "IchigoMintG-eagle-import:GND1"
+			(power)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#SUPPLY"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND1"
+				(at -2.159 -3.175 0)
+				(effects
+					(font
+						(size 1.778 1.5113)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND1_1_0"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy -1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 2.54 270)
+					(length 2.54)
+					(name "GND1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
 							)
 						)
 					)
@@ -1029,6 +1566,363 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Switch:SW_Wuerth_450301014042"
+			(pin_names
+				(offset 1)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "SW"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_Wuerth_450301014042"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Button_Switch_THT:SW_Slide-03_Wuerth-WS-SLTV_10x2.5x6.4_P2.54mm"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/450301014042.pdf"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Switch slide, single pole double throw"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "changeover single-pole opposite-side-connection double-throw spdt ON-ON"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SW*Wuerth*WS*SLTV*10x2.5x6.4*P2.54mm*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SW_Wuerth_450301014042_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.651 0.254) (xy 1.651 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_Wuerth_450301014042_1_1"
+				(rectangle
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "hoshidukiyo:XCL103_DCDC_Module"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "XCL103_DCDC_Module_0_1"
+				(rectangle
+					(start -3.81 -1.27)
+					(end 5.08 -8.89)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "XCL103_DCDC_Module_1_1"
+				(pin input line
+					(at -6.35 -2.54 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -6.35 -5.08 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -6.35 -7.62 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 7.62 -5.08 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 7.62 -7.62 180)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2004,6 +2898,12 @@
 		(uuid "0a587856-df6c-4cac-a868-9ac4350b626d")
 	)
 	(junction
+		(at 152.4 29.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0a9d0d39-8518-488f-a01d-892e819b88dd")
+	)
+	(junction
 		(at 213.36 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2136,16 +3036,34 @@
 		(uuid "3817bd56-6142-42f8-896e-3126e6782f07")
 	)
 	(junction
+		(at 172.72 29.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "390f7366-5e7b-4fec-9036-dd9f64dae043")
+	)
+	(junction
 		(at 137.16 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3a327c8d-3b63-43e8-9ca6-54dd0014dc71")
 	)
 	(junction
+		(at 147.32 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "40514a0c-f8af-4f3b-86c5-1e7dafc0bb73")
+	)
+	(junction
 		(at 121.92 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "44d27be1-6f6d-485d-b564-b8cf689e1daf")
+	)
+	(junction
+		(at 167.64 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "44e8e494-afb3-4980-ba4d-b5ad685bd1c1")
 	)
 	(junction
 		(at 304.8 185.42)
@@ -2582,8 +3500,26 @@
 		(uuid "22b7ad7b-1286-43cd-9f57-90ab65fed824")
 	)
 	(no_connect
+		(at 139.7 38.1)
+		(uuid "4ce2c10c-19e1-4424-89e1-db596f7f1a9b")
+	)
+	(no_connect
 		(at 358.14 193.04)
 		(uuid "608f5f5c-a4f7-4e9f-9125-fcbbd708966c")
+	)
+	(no_connect
+		(at 139.7 27.94)
+		(uuid "cb4c44ae-fc2b-4d7d-805c-b7f4580acc58")
+	)
+	(wire
+		(pts
+			(xy 152.4 34.29) (xy 152.4 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "004ffe44-02cf-4206-bfe8-e9a986f76500")
 	)
 	(wire
 		(pts
@@ -2594,6 +3530,16 @@
 			(type default)
 		)
 		(uuid "005c78f3-e75e-4f6d-8e4f-caf5959b5ac4")
+	)
+	(wire
+		(pts
+			(xy 172.72 29.21) (xy 172.72 25.4)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "00e74428-d10b-441d-bc2a-18528c5e9370")
 	)
 	(wire
 		(pts
@@ -2624,6 +3570,16 @@
 			(type default)
 		)
 		(uuid "03846b48-ef9d-4a74-ad7f-a82486bb3a23")
+	)
+	(wire
+		(pts
+			(xy 170.18 29.21) (xy 172.72 29.21)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "07267235-0e3c-4f5a-b2fa-c4d6aaaadf0a")
 	)
 	(wire
 		(pts
@@ -2704,6 +3660,26 @@
 			(type default)
 		)
 		(uuid "14d7a6a0-c2d7-4421-9973-0208a1d01793")
+	)
+	(wire
+		(pts
+			(xy 166.37 29.21) (xy 170.18 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1561875e-0f4c-4c2b-84e6-0d3079413139")
+	)
+	(wire
+		(pts
+			(xy 147.32 40.64) (xy 154.94 40.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "161656f9-232e-4a42-aa0e-c4750f64c993")
 	)
 	(wire
 		(pts
@@ -2857,6 +3833,26 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 38.1) (xy 167.64 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4188398f-37f1-40d4-982a-ba6c7ae378cf")
+	)
+	(wire
+		(pts
+			(xy 152.4 29.21) (xy 152.4 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46294336-8950-4de9-b69a-8da1bc755250")
+	)
+	(wire
+		(pts
 			(xy 283.845 119.38) (xy 294.005 119.38)
 		)
 		(stroke
@@ -2864,6 +3860,16 @@
 			(type default)
 		)
 		(uuid "467b846f-1fb0-46a0-b560-cce9b9acf876")
+	)
+	(wire
+		(pts
+			(xy 128.27 27.94) (xy 134.62 27.94)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "47ac4baa-f3ea-4f2e-b84f-46dd1c7be69c")
 	)
 	(wire
 		(pts
@@ -2904,6 +3910,16 @@
 			(type default)
 		)
 		(uuid "4b344fa3-0063-420f-9f73-2a5fa96eeda9")
+	)
+	(wire
+		(pts
+			(xy 147.32 29.21) (xy 152.4 29.21)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "4b9fe706-5b4f-41f8-bf2c-a2340f3dd05d")
 	)
 	(wire
 		(pts
@@ -2954,6 +3970,16 @@
 			(type default)
 		)
 		(uuid "4ec96c00-7129-4055-899e-81cb1e9958a9")
+	)
+	(wire
+		(pts
+			(xy 166.37 31.75) (xy 167.64 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ed74eee-972c-4443-b0a0-17d4226befae")
 	)
 	(wire
 		(pts
@@ -3187,6 +4213,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 29.21) (xy 147.32 40.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7bf63d1c-9890-49c9-b759-90d13b96ac7b")
+	)
+	(wire
+		(pts
 			(xy 34.29 68.58) (xy 34.29 80.01)
 		)
 		(stroke
@@ -3327,6 +4363,16 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 31.75) (xy 167.64 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97f304ff-a065-4b83-9431-9433a69884dd")
+	)
+	(wire
+		(pts
 			(xy 187.96 119.38) (xy 187.96 139.7)
 		)
 		(stroke
@@ -3427,6 +4473,16 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 38.1) (xy 152.4 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6403917-52ce-4379-94e0-d7d503e66f8b")
+	)
+	(wire
+		(pts
 			(xy 203.2 127) (xy 228.6 127)
 		)
 		(stroke
@@ -3434,6 +4490,16 @@
 			(type default)
 		)
 		(uuid "a756be1e-1303-48ab-aae4-775feeffaedd")
+	)
+	(wire
+		(pts
+			(xy 128.27 27.94) (xy 128.27 35.56)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a8c0daaa-75e7-4b08-8d53-07f5b137b1e0")
 	)
 	(wire
 		(pts
@@ -3537,6 +4603,26 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 30.48) (xy 172.72 29.21)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "b7512ad0-ec4c-41a2-859a-4e50a787470c")
+	)
+	(wire
+		(pts
+			(xy 137.16 38.1) (xy 137.16 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b76fcf52-07ff-4534-aef8-07b7f225f032")
+	)
+	(wire
+		(pts
 			(xy 152.4 147.32) (xy 177.8 147.32)
 		)
 		(stroke
@@ -3584,6 +4670,16 @@
 			(type default)
 		)
 		(uuid "c143ed06-6709-451f-91f4-712be1ee0a92")
+	)
+	(wire
+		(pts
+			(xy 137.16 40.64) (xy 147.32 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c34376e0-f20b-4933-a4f8-695c16b26cd2")
 	)
 	(wire
 		(pts
@@ -3677,6 +4773,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 40.64) (xy 166.37 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d31c56ec-47cd-4be7-801d-8300d015d602")
+	)
+	(wire
+		(pts
 			(xy 85.09 139.7) (xy 85.09 157.48)
 		)
 		(stroke
@@ -3717,6 +4823,16 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 38.1) (xy 172.72 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8b27823-7a07-4241-8b3e-b121732086cc")
+	)
+	(wire
+		(pts
 			(xy 30.48 200.66) (xy 22.86 200.66)
 		)
 		(stroke
@@ -3734,6 +4850,16 @@
 			(type default)
 		)
 		(uuid "db8a0111-5a6f-4918-83ef-bf60b0c1d4ca")
+	)
+	(wire
+		(pts
+			(xy 166.37 34.29) (xy 166.37 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcf12252-6f26-454d-8f47-bce0a49e61ac")
 	)
 	(wire
 		(pts
@@ -4810,7 +5936,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 220.98 139.7 0)
 			(effects
 				(font
@@ -5455,7 +6581,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 220.98 80.01 0)
 			(effects
 				(font
@@ -5833,7 +6959,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 41.91 139.7 0)
 			(effects
 				(font
@@ -6538,6 +7664,151 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VCC")
+		(at 172.72 25.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "29743fd1-8c3f-43a4-b38d-6efb5c29c721")
+		(property "Reference" "#PWR014"
+			(at 172.72 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VCC"
+			(at 172.72 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 172.72 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 172.72 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8db58b96-7aca-4bcd-89b6-ea40fd0ce8ce")
+		)
+		(instances
+			(project "hoshidukiyo_right"
+				(path "/b79a7110-d56c-43d7-8259-e4d09d37928c"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "hoshidukiyo:XCL103_DCDC_Module")
+		(at 158.75 26.67 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "29840bcf-6bf0-40ad-b6eb-07dbab9b0e52")
+		(property "Reference" "U2"
+			(at 159.258 26.416 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 159.385 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "hoshidukiyo:XCL103"
+			(at 158.75 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 158.75 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "31330575-20c4-4991-9ba1-f9c2c75ec024")
+		)
+		(pin "6"
+			(uuid "2f42256e-fff5-4b50-9250-7ad50fb43569")
+		)
+		(pin "5"
+			(uuid "8c83866b-55a7-41c3-8d02-20dec4a160a6")
+		)
+		(pin "3"
+			(uuid "4aaf5c21-de8c-4dbf-ac95-14c7a5d76a9b")
+		)
+		(pin "1"
+			(uuid "99f1ad60-2a03-4779-ab69-81fe3f8a3860")
+		)
+		(pin "4"
+			(uuid "879fb0e8-fb34-47ea-a448-77d012484ff7")
+		)
+		(instances
+			(project ""
+				(path "/b79a7110-d56c-43d7-8259-e4d09d37928c"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 293.37 31.75 0)
 		(mirror x)
@@ -6598,6 +7869,72 @@
 			(project "hoshidukiyo_right"
 				(path "/b79a7110-d56c-43d7-8259-e4d09d37928c"
 					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "IchigoMintG-eagle-import:GND1")
+		(at 128.27 45.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "30aa6f19-e4c7-444d-a335-c973be506bea")
+		(property "Reference" "#SUPPLY01"
+			(at 128.27 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 126.111 48.895 0)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 128.27 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "87942217-4def-4006-82a4-52ef03b076f0")
+		)
+		(instances
+			(project "hoshidukiyo_right"
+				(path "/b79a7110-d56c-43d7-8259-e4d09d37928c"
+					(reference "#SUPPLY01")
 					(unit 1)
 				)
 			)
@@ -6803,7 +8140,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 92.71 139.7 0)
 			(effects
 				(font
@@ -6869,7 +8206,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 119.38 139.7 0)
 			(effects
 				(font
@@ -6935,7 +8272,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 41.91 100.33 0)
 			(effects
 				(font
@@ -7161,7 +8498,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 144.78 139.7 0)
 			(effects
 				(font
@@ -7754,7 +9091,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 119.38 119.38 0)
 			(effects
 				(font
@@ -7883,7 +9220,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 195.58 139.7 0)
 			(effects
 				(font
@@ -8051,6 +9388,75 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Battery_Cell")
+		(at 128.27 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4de4e7aa-ba4d-4088-8fdd-0babdae18112")
+		(property "Reference" "BT1"
+			(at 132.08 37.5284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Battery_Cell"
+			(at 123.444 41.656 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "kbd_Parts:Battery_BMP_2pin"
+			(at 128.27 39.116 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 128.27 39.116 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Single-cell battery"
+			(at 128.27 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "d4e85fcf-e7b4-44d7-82cf-cea73b99527c")
+		)
+		(pin "1"
+			(uuid "580b0604-844f-4e8f-be19-91f2810f4673")
+		)
+		(instances
+			(project ""
+				(path "/b79a7110-d56c-43d7-8259-e4d09d37928c"
+					(reference "BT1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "kbd:SW_PUSH")
 		(at 41.91 80.01 0)
 		(unit 1)
@@ -8077,7 +9483,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 41.91 80.01 0)
 			(effects
 				(font
@@ -8368,7 +9774,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 170.18 119.38 0)
 			(effects
 				(font
@@ -8497,7 +9903,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 195.58 119.38 0)
 			(effects
 				(font
@@ -8683,6 +10089,79 @@
 			(project "hoshidukiyo_right"
 				(path "/b79a7110-d56c-43d7-8259-e4d09d37928c"
 					(reference "LED1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Wuerth_450301014042")
+		(at 137.16 33.02 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5cde3420-c1cc-4ac8-97f6-3dbf28d36917")
+		(property "Reference" "SW37"
+			(at 142.24 31.7499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SW_Wuerth_450301014042"
+			(at 142.24 34.2899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_Slide-03_Wuerth-WS-SLTV_10x2.5x6.4_P2.54mm"
+			(at 147.32 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/450301014042.pdf"
+			(at 144.78 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Switch slide, single pole double throw"
+			(at 137.16 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b7cfe514-a5fe-4571-8f59-a9c256b3beb9")
+		)
+		(pin "3"
+			(uuid "5115b9ad-4763-42c8-a01d-9a3a3431f25b")
+		)
+		(pin "2"
+			(uuid "e43ab463-03ec-45bc-83f3-cb79a328a230")
+		)
+		(instances
+			(project ""
+				(path "/b79a7110-d56c-43d7-8259-e4d09d37928c"
+					(reference "SW37")
 					(unit 1)
 				)
 			)
@@ -8917,7 +10396,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 68.58 119.38 0)
 			(effects
 				(font
@@ -8983,7 +10462,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 170.18 139.7 0)
 			(effects
 				(font
@@ -9290,7 +10769,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 92.71 100.33 0)
 			(effects
 				(font
@@ -9888,7 +11367,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 195.58 100.33 0)
 			(effects
 				(font
@@ -10264,7 +11743,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 170.18 100.33 0)
 			(effects
 				(font
@@ -10330,7 +11809,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 195.58 80.01 0)
 			(effects
 				(font
@@ -10987,7 +12466,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 144.78 119.38 0)
 			(effects
 				(font
@@ -11053,7 +12532,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 68.58 139.7 0)
 			(effects
 				(font
@@ -11217,7 +12696,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 119.38 80.01 0)
 			(effects
 				(font
@@ -11323,6 +12802,75 @@
 		)
 	)
 	(symbol
+		(lib_id "IchigoMintG-eagle-import:C-EUC0603")
+		(at 172.72 33.02 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a2794b6a-c603-4513-a76f-4668ad27a03c")
+		(property "Reference" "C4"
+			(at 173.736 32.258 0)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 174.244 37.719 0)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "IchigoPerfe:C025-030X050"
+			(at 172.72 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 172.72 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "39441988-4ce6-44e7-97ae-329b8a54a9c0")
+		)
+		(pin "2"
+			(uuid "a490f260-69db-4278-bf3c-49dae5f6c45b")
+		)
+		(instances
+			(project "hoshidukiyo_right"
+				(path "/b79a7110-d56c-43d7-8259-e4d09d37928c"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "kbd:SW_PUSH")
 		(at 144.78 80.01 0)
 		(unit 1)
@@ -11348,7 +12896,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 144.78 80.01 0)
 			(effects
 				(font
@@ -11414,7 +12962,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 41.91 119.38 0)
 			(effects
 				(font
@@ -11480,7 +13028,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 220.98 100.33 0)
 			(effects
 				(font
@@ -12239,6 +13787,73 @@
 		)
 	)
 	(symbol
+		(lib_name "GND_2")
+		(lib_id "power:GND")
+		(at 167.64 44.45 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b1d859ca-830d-4509-8b1e-df4df6c9ba19")
+		(property "Reference" "#PWR013"
+			(at 167.64 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 167.64 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 167.64 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 167.64 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bc47410f-2baf-4198-9604-d58e4222fc48")
+		)
+		(instances
+			(project ""
+				(path "/b79a7110-d56c-43d7-8259-e4d09d37928c"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Simulation_SPICE:DIODE")
 		(at 100.33 83.82 270)
 		(unit 1)
@@ -12362,7 +13977,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 119.38 100.33 0)
 			(effects
 				(font
@@ -12428,7 +14043,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 92.71 157.48 0)
 			(effects
 				(font
@@ -12623,7 +14238,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 144.78 100.33 0)
 			(effects
 				(font
@@ -12752,7 +14367,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 170.18 80.01 0)
 			(effects
 				(font
@@ -13118,7 +14733,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 92.71 119.38 0)
 			(effects
 				(font
@@ -14045,7 +15660,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1.5u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1.5u"
 			(at 41.91 157.48 0)
 			(effects
 				(font
@@ -14111,7 +15726,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 68.58 100.33 0)
 			(effects
 				(font
@@ -14275,7 +15890,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 220.98 119.38 0)
 			(effects
 				(font
@@ -14513,7 +16128,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 68.58 80.01 0)
 			(effects
 				(font
@@ -14742,7 +16357,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 92.71 74.93 0)
 			(effects
 				(font
@@ -14873,7 +16488,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kbd_SW:CherryMX_Solder_1u"
+		(property "Footprint" "kbd_SW:CherryMX_Hotswap_1u"
 			(at 68.58 157.48 0)
 			(effects
 				(font
