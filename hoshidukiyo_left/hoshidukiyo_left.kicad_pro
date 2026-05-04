@@ -540,7 +540,7 @@
       "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../step/hoshidukiyo_left.step",
       "svg": "",
       "vrml": ""
     },
