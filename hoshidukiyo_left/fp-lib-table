@@ -1,4 +1,8 @@
 (fp_lib_table
   (version 7)
-  (lib (name "keyboard-parts")(type "KiCad")(uri "${KIPRJMOD}/keyboard-parts.pretty")(options "")(descr ""))
+  (lib (name "kbd_Hole")(type "KiCad")(uri "/Users/ryouma/Documents/hoshidukiyo/KiCAD_FootPrint/kbd_Hole")(options "")(descr ""))
+  (lib (name "kbd_Parts")(type "KiCad")(uri "/Users/ryouma/Documents/hoshidukiyo/KiCAD_FootPrint/kbd_Parts")(options "")(descr ""))
+  (lib (name "kbd_SW")(type "KiCad")(uri "/Users/ryouma/Documents/hoshidukiyo/KiCAD_FootPrint/kbd_SW")(options "")(descr ""))
+  (lib (name "kbd_SW_Hole")(type "KiCad")(uri "/Users/ryouma/Documents/hoshidukiyo/KiCAD_FootPrint/kbd_SW_Hole")(options "")(descr ""))
+  (lib (name "Keebio-Parts")(type "KiCad")(uri "/Users/ryouma/Documents/hoshidukiyo/Keebio-Parts.pretty")(options "")(descr ""))
 )

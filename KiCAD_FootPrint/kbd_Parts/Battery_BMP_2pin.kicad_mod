@@ -1,0 +1,72 @@
+(footprint "Battery_BMP_2pin"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "BT1"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "8ae14631-750b-4ad1-8f4e-41c8d9ae00bc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Battery_Cell"
+		(at 0 13.97 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "657062f0-4b92-4d8f-8ded-4549a36cbf14")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "~"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "19a9b2f9-8a20-4587-9a88-9f52cf09a459")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Single-cell battery"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "46a6b0d6-f8bd-4df5-9802-18a3a0c2ec7a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(pad "1" thru_hole circle
+		(at 0 -1.544)
+		(size 1.524 1.524)
+		(drill 0.8128)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0b440ca4-1bc2-426a-a9bd-e361a09815d6")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0.996)
+		(size 1.524 1.524)
+		(drill 0.8128)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "07a783d3-e5dc-4479-a25b-5d37ad16f9c4")
+	)
+	(embedded_fonts no)
+)

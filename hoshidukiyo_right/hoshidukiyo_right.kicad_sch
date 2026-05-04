@@ -6360,7 +6360,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 177.8 104.14 0)
 			(effects
 				(font
@@ -6801,7 +6801,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 76.2 104.14 0)
 			(effects
 				(font
@@ -7027,7 +7027,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 203.2 104.14 0)
 			(effects
 				(font
@@ -7323,7 +7323,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 100.33 143.51 0)
 			(effects
 				(font
@@ -7421,7 +7421,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 49.53 143.51 0)
 			(effects
 				(font
@@ -7594,7 +7594,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 228.6 143.51 0)
 			(effects
 				(font
@@ -7969,7 +7969,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 100.33 123.19 0)
 			(effects
 				(font
@@ -8403,7 +8403,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 152.4 123.19 0)
 			(effects
 				(font
@@ -8566,7 +8566,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 228.6 123.19 0)
 			(effects
 				(font
@@ -8739,7 +8739,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 76.2 143.51 0)
 			(effects
 				(font
@@ -8836,7 +8836,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 177.8 143.51 0)
 			(effects
 				(font
@@ -8933,7 +8933,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 177.8 123.19 0)
 			(effects
 				(font
@@ -9679,7 +9679,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 177.8 83.82 0)
 			(effects
 				(font
@@ -10530,7 +10530,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 203.2 123.19 0)
 			(effects
 				(font
@@ -10903,7 +10903,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 100.33 104.14 0)
 			(effects
 				(font
@@ -11001,7 +11001,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 49.53 83.82 0)
 			(effects
 				(font
@@ -11585,7 +11585,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 203.2 83.82 0)
 			(effects
 				(font
@@ -11941,7 +11941,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 49.53 123.19 0)
 			(effects
 				(font
@@ -12038,7 +12038,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 152.4 104.14 0)
 			(effects
 				(font
@@ -12274,7 +12274,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 152.4 143.51 0)
 			(effects
 				(font
@@ -12371,7 +12371,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 203.2 143.51 0)
 			(effects
 				(font
@@ -12601,7 +12601,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 127 83.82 0)
 			(effects
 				(font
@@ -12828,7 +12828,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "IchigoPerfe:C025-030X050"
+		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm"
 			(at 172.72 33.02 0)
 			(effects
 				(font
@@ -13097,7 +13097,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 76.2 83.82 0)
 			(effects
 				(font
@@ -13258,7 +13258,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 76.2 123.19 0)
 			(effects
 				(font
@@ -13418,7 +13418,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 228.6 104.14 0)
 			(effects
 				(font
@@ -13579,7 +13579,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 100.33 161.29 0)
 			(effects
 				(font
@@ -13882,7 +13882,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 100.33 83.82 0)
 			(effects
 				(font
@@ -14500,7 +14500,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 152.4 83.82 0)
 			(effects
 				(font
@@ -14802,7 +14802,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 49.53 161.29 0)
 			(effects
 				(font
@@ -14900,7 +14900,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 76.2 161.29 0)
 			(effects
 				(font
@@ -15062,7 +15062,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 49.53 104.14 0)
 			(effects
 				(font
@@ -15298,7 +15298,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 127 143.51 0)
 			(effects
 				(font
@@ -15795,7 +15795,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 127 123.19 0)
 			(effects
 				(font
@@ -16034,7 +16034,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 228.6 83.82 0)
 			(effects
 				(font
@@ -16197,7 +16197,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 127 104.14 0)
 			(effects
 				(font

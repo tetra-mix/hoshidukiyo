@@ -4560,7 +4560,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 177.8 104.14 0)
 			(effects
 				(font
@@ -4796,7 +4796,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 76.2 104.14 0)
 			(effects
 				(font
@@ -5158,7 +5158,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 100.33 143.51 0)
 			(effects
 				(font
@@ -5256,7 +5256,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 49.53 143.51 0)
 			(effects
 				(font
@@ -5496,7 +5496,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 100.33 123.19 0)
 			(effects
 				(font
@@ -5867,7 +5867,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 152.4 123.19 0)
 			(effects
 				(font
@@ -6003,6 +6003,69 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 124.46 208.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "410adc13-af1d-4ac7-815d-283c28c38ed9")
+		(property "Reference" "H21"
+			(at 127 207.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 127 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 124.46 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 124.46 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 124.46 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hoshidukiyo_left"
+				(path "/b79a7110-d56c-43d7-8259-e4d09d37928c"
+					(reference "H21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Salicylic_kbd:LED_SK6812MINI-E")
 		(at 243.84 193.04 0)
 		(mirror x)
@@ -6106,7 +6169,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 76.2 143.51 0)
 			(effects
 				(font
@@ -6203,7 +6266,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 177.8 143.51 0)
 			(effects
 				(font
@@ -6300,7 +6363,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 177.8 123.19 0)
 			(effects
 				(font
@@ -6722,7 +6785,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 177.8 83.82 0)
 			(effects
 				(font
@@ -7436,7 +7499,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 100.33 104.14 0)
 			(effects
 				(font
@@ -7534,7 +7597,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 49.53 83.82 0)
 			(effects
 				(font
@@ -7981,7 +8044,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 49.53 123.19 0)
 			(effects
 				(font
@@ -8141,7 +8204,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 152.4 104.14 0)
 			(effects
 				(font
@@ -8314,7 +8377,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 152.4 143.51 0)
 			(effects
 				(font
@@ -8607,7 +8670,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 127 83.82 0)
 			(effects
 				(font
@@ -8968,7 +9031,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 76.2 83.82 0)
 			(effects
 				(font
@@ -9066,7 +9129,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 76.2 123.19 0)
 			(effects
 				(font
@@ -9290,7 +9353,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 177.8 161.29 0)
 			(effects
 				(font
@@ -9526,7 +9589,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 100.33 83.82 0)
 			(effects
 				(font
@@ -10144,7 +10207,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 152.4 83.82 0)
 			(effects
 				(font
@@ -10383,7 +10446,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 127 161.29 0)
 			(effects
 				(font
@@ -10481,7 +10544,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 152.4 161.29 0)
 			(effects
 				(font
@@ -10643,7 +10706,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 49.53 104.14 0)
 			(effects
 				(font
@@ -10707,6 +10770,69 @@
 			(project "hoshidukiyo_left"
 				(path "/b79a7110-d56c-43d7-8259-e4d09d37928c"
 					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 124.46 228.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c7ffb021-2399-4a27-b5dc-2c8142aa66d7")
+		(property "Reference" "H24"
+			(at 127 227.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 127 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 124.46 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 124.46 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 124.46 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hoshidukiyo_left"
+				(path "/b79a7110-d56c-43d7-8259-e4d09d37928c"
+					(reference "H24")
 					(unit 1)
 				)
 			)
@@ -10804,7 +10930,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 127 143.51 0)
 			(effects
 				(font
@@ -11210,6 +11336,69 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 124.46 222.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e13607a4-910e-42e4-ba39-c5df89587346")
+		(property "Reference" "H23"
+			(at 127 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 127 223.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 124.46 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 124.46 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 124.46 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hoshidukiyo_left"
+				(path "/b79a7110-d56c-43d7-8259-e4d09d37928c"
+					(reference "H23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Simulation_SPICE:DIODE")
 		(at 127 123.19 270)
 		(unit 1)
@@ -11238,7 +11427,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 127 123.19 0)
 			(effects
 				(font
@@ -11302,6 +11491,69 @@
 			(project "hoshidukiyo_left"
 				(path "/b79a7110-d56c-43d7-8259-e4d09d37928c"
 					(reference "D16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 124.46 215.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e2d84f35-3e3c-4b52-a67e-7a1510a2967f")
+		(property "Reference" "H22"
+			(at 127 214.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 127 217.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 124.46 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 124.46 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 124.46 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hoshidukiyo_left"
+				(path "/b79a7110-d56c-43d7-8259-e4d09d37928c"
+					(reference "H22")
 					(unit 1)
 				)
 			)
@@ -11666,7 +11918,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "kbd_Parts:Dioade_TH_SMD_double"
+		(property "Footprint" "kbd_Parts:Diode_TH_SMD_double"
 			(at 127 104.14 0)
 			(effects
 				(font
