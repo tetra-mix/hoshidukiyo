@@ -79,7 +79,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "../dxf/")
+			(outputdirectory "../dxf/full/")
 		)
 	)
 	(net 0 "")
