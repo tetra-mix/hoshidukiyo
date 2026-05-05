@@ -11,21 +11,21 @@ enum layers {
 
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     [_BASE] = LAYOUT(
-        JP_HASH, JP_LPRN,
-        JP_DQUO, JP_DLR,  JP_QUOT, JP_RPRN,
-        JP_ZKHK, JP_EXLM, JP_PERC, JP_AMPR, JP_0,    JP_EQL,  JP_TILD, JP_PIPE,
+        JP_3,    JP_8,
+        JP_2,    JP_4,    JP_7,    JP_9,
+        JP_ZKHK, JP_1,    JP_5,    JP_6,    JP_0,    JP_MINS, S(KC_6), JP_YEN,
 
-        KC_E,    KC_I,
-        KC_W,    KC_R,    KC_U,    KC_O,
-        KC_TAB,  KC_Q,    KC_T,    KC_Y,    KC_P,    JP_AT,   JP_MINS, JP_LCBR,
+        JP_E,    JP_I,
+        JP_W,    JP_R,    JP_U,    JP_O,
+        KC_TAB,  JP_Q,    JP_T,    JP_Y,    JP_P,    S(KC_2), JP_UNDS, KC_LBRC,
 
-        KC_D,    KC_K,
-        KC_S,    KC_F,    KC_J,    KC_L,
-        KC_LCTL, KC_A,    KC_G,    KC_H,    JP_SCLN, JP_COLN, KC_UP,   JP_RBRC,
+        JP_D,    JP_K,
+        JP_S,    JP_F,    JP_J,    JP_L,
+        KC_LCTL, JP_A,    JP_G,    JP_H,    JP_SCLN, JP_COLN, KC_UP,   KC_RBRC,
 
-        KC_C,    JP_LABK,
-        KC_X,    KC_V,    KC_M,    JP_RABK,
-        KC_LSFT, KC_Z,    KC_B,    KC_N,    JP_QUES, KC_LEFT, KC_DOWN, KC_RGHT,
+        JP_C,    JP_COMM,
+        JP_X,    JP_V,    JP_M,    JP_DOT,
+        KC_LSFT, JP_Z,    JP_B,    JP_N,    JP_SLSH, KC_LEFT, KC_DOWN, KC_RGHT,
 
         KC_LGUI, KC_LALT, JP_HENK, KC_BSPC,
         LT(_FN, KC_SPC), LT(_FN, KC_ENT)
