@@ -40,3 +40,13 @@ KiCad 標準ライブラリ（MountingHole など）と、リポジトリに含�
  * おそらくsplitの問題？
 
 旧筐体 vr3.x（Fusion 360 の f3d・STL・3MF）は `release/vr3.2` ブランチの `3DCase/` に残してあります。
+
+## ライセンス
+
+| 対象 | ライセンス |
+|---|---|
+| 基板・プレート・筐体・DXF・スクリプトなど（下記以外） | MIT（[`LICENSE`](LICENSE)） |
+| `firmware/`（QMK） | GPL-2.0-or-later（[`firmware/LICENSE`](firmware/LICENSE)） |
+| `kicad/lib/KiCAD_FootPrint/` | MIT（Salicylic_acid3、[`Licence.txt`](kicad/lib/KiCAD_FootPrint/Licence.txt)） |
+| `kicad/lib/Keebio-Parts.pretty/` | MIT（Keebio、[`LICENSE`](kicad/lib/Keebio-Parts.pretty/LICENSE)） |
+| `kicad/lib/3dmodels/` のうち KiCad 公式モデル | CC-BY-SA 4.0 + 例外（KiCad ライブラリのライセンス） |
