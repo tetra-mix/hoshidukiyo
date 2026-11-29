@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "hoshidukiyo")(type "KiCad")(uri "${KIPRJMOD}/../lib/hoshidukiyo.kicad_sym")(options "")(descr ""))
+  (lib (name "Salicylic_kbd")(type "Legacy")(uri "${KIPRJMOD}/../lib/KiCAD_FootPrint/Salicylic_kbd_Library/Salicylic_kbd.lib")(options "")(descr ""))
+)
