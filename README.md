@@ -20,7 +20,6 @@
 ├── case/                      3D プリント筐体
 │   ├── vr4.0/                   現行版（ネジなし）
 │   ├── tools/case_gen.py        vr4.0 の生成スクリプト
-│   └── archive/vr3.x/           旧版
 ├── firmware/
 │   ├── qmk/                     QMK（左右）
 │   ├── qmk_right/               QMK（右のみ）
@@ -39,3 +38,5 @@ KiCad 標準ライブラリ（MountingHole など）と、リポジトリに含�
 ## Issue
 * qmk_rightだと右側が動くが左込みのqmkだと動かない
  * おそらくsplitの問題？
+
+旧筐体 vr3.x（Fusion 360 の f3d・STL・3MF）は `archive/case-vr3.x` ブランチの `3DCase/` に残してあります。
