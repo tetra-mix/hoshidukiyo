@@ -47,6 +47,16 @@ KiCad 標準ライブラリ（MountingHole など）と、リポジトリに含�
 |---|---|
 | 基板・プレート・筐体・DXF・スクリプトなど（下記以外） | MIT（[`LICENSE`](LICENSE)） |
 | `firmware/`（QMK） | GPL-2.0-or-later（[`firmware/LICENSE`](firmware/LICENSE)） |
-| `kicad/lib/KiCAD_FootPrint/` | MIT（Salicylic_acid3、[`Licence.txt`](kicad/lib/KiCAD_FootPrint/Licence.txt)） |
-| `kicad/lib/Keebio-Parts.pretty/` | MIT（Keebio、[`LICENSE`](kicad/lib/Keebio-Parts.pretty/LICENSE)） |
-| `kicad/lib/3dmodels/` のうち KiCad 公式モデル | CC-BY-SA 4.0 + 例外（KiCad ライブラリのライセンス） |
+
+### 他の人が作ったデータ
+
+| データ | 使っている場所 | 出どころ | ライセンス |
+|---|---|---|---|
+| フットプリント kbd_Parts / kbd_SW / kbd_SW_Hole / kbd_Hole、シンボル Salicylic_kbd | `kicad/lib/KiCAD_FootPrint/`、基板・回路図 | [Salicylic-acid3/KiCAD_FootPrint](https://github.com/Salicylic-acid3/KiCAD_FootPrint) | MIT（© 2020 Salicylic_acid3、[`Licence.txt`](kicad/lib/KiCAD_FootPrint/Licence.txt)） |
+| フットプリント Keebio-Parts（ArduinoProMicro など） | `kicad/lib/Keebio-Parts.pretty/`、基板 | [keebio/Keebio-Parts.pretty](https://github.com/keebio/Keebio-Parts.pretty) | MIT（© 2018 Keebio、[`LICENSE`](kicad/lib/Keebio-Parts.pretty/LICENSE)） |
+| シンボル kbd（ProMicro、SW_PUSH） | 回路図に埋め込み | [foostan/kbd](https://github.com/foostan/kbd) | MIT（© 2020 foostan） |
+| KiCad 標準のシンボル・フットプリント（Device、power、MountingHole など） | 回路図・基板に埋め込み | KiCad 公式ライブラリ | CC-BY-SA 4.0 + 例外（設計に使うだけなら制限なし） |
+| 3D モデル `D_DO-35_SOD27_P7.62mm_Horizontal.step`、`PinHeader_1x02_P2.54mm_Vertical.step` | `kicad/lib/3dmodels/hoshidukiyo.3dshapes/` | KiCad 公式ライブラリ | CC-BY-SA 4.0 + 例外 |
+| シンボル C-EUC0603、GND1（IchigoMintG-eagle-import） | 右手側の回路図に埋め込み | 不明（Eagle からの取り込み。汎用のコンデンサと GND の記号） | 不明 |
+
+XCL103 のシンボル・フットプリント（`kicad/lib/hoshidukiyo.*`）と、`kicad/lib/3dmodels/` の上記以外の 3D モデルは、このリポジトリで作ったものです。
