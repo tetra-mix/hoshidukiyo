@@ -48,11 +48,13 @@ WALL_TOP     = PLATE_TOP                           # 壁はアクリル上面と
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 
-# TRRS ジャックの逃げ (旧 vr3.2 の床の凹みと同じ位置, STL 座標)
-TRRS_CUT = {
-    'left':  box(146.75, -66.8, 175.0, -59.0),
-    'right': box(10.0,  -65.3, 47.51, -57.69),
-}
+# TRRS ジャック (MJ-4PP-9, 基板裏面実装, 本体 6x12mm)
+# ジャックの差し込み口は基板の端から約 2.2mm 内側にあるので、プラグの根元が太いと基板に当たる。
+# 筐体側では、差し込み口の前の壁と床をできるだけ大きく取り除いて、太いプラグでも届く範囲を広げる。
+JACK_BODY_W   = 6.0 + 0.6   # 床の抜き (本体幅 + すき間)
+JACK_BODY_L   = 12.0 + 0.6
+JACK_OPEN_W   = 16.0        # 差し込み口の前の開口の幅 (プラグ根元 Φ14 程度まで)
+JACK_OPEN_TOP = PLATE_BOTTOM  # 開口の上端 (アクリルの下面まで開ける)
 
 # アクリルプレートの外形 (基板外形 + 0.4mm。右は電池部分の切り欠きも覆う)
 ACRYLIC_DXF = {
@@ -111,6 +113,7 @@ def load_board(side):
     outline = _chain(segs)
 
     holes, sockets = [], []
+    jack = None
     for fp in _find(t, 'footprint'):
         at = [float(v) for v in _find(fp, 'at')[0][1:]]
         x, y, rot = at[0], at[1], (at[2] if len(at) > 2 else 0.0)
@@ -121,6 +124,8 @@ def load_board(side):
             px = x + pa[0]*math.cos(a) - pa[1]*math.sin(a)
             py = y + pa[0]*math.sin(a) + pa[1]*math.cos(a)
             pads.append((px, -py, p[2], _find(p, 'layers')[0][1]))
+        if 'TRRS' in fp[1]:
+            jack = (x, -y, rot)
         if 'MountingHole' in fp[1]:
             holes.append((x, -y))
         elif fp[1].startswith('kbd_SW:CherryMX_Hotswap'):
@@ -135,7 +140,7 @@ def load_board(side):
     led_pads = [(px, py) for fp in _find(t, 'footprint') if 'LED_SK6812' in fp[1]
                 for px, py in [_led_center(fp)]]
     mount = [h for h in holes if min((math.hypot(h[0]-lx, h[1]-ly) for lx, ly in led_pads), default=99) > 1.0]
-    return outline, mount, sockets
+    return outline, mount, sockets, jack
 
 def _chain(segs, tol=0.1):
     """端点が少しずれている Edge.Cuts をつないで 1 つの閉じた外形にする"""
@@ -197,6 +202,27 @@ def prism_xz(pts, width):
 def place(man, x, y, ang_deg):
     return man.rotate([0, 0, ang_deg]).translate([x, y, 0])
 
+# ---------------------------------------------------------------- TRRS ジャック
+def jack_cuts(outline, jack):
+    x, y, rot = jack
+    # 足跡の長手方向は KiCad ローカル y。STL 座標 (y 反転) での向き
+    a = -math.radians(rot)
+    ax = np.array([-math.sin(a), -math.cos(a)])   # ローカル +y 方向 (STL 座標)
+    ends = [np.array([x, y]) + sgn * ax * 6.0 for sgn in (1, -1)]
+    # 基板の端に近いほうが差し込み口
+    mouth = min(ends, key=lambda e: outline.exterior.distance(Point(*e)))
+    out = (mouth - np.array([x, y])) / 6.0
+    side = np.array([-out[1], out[0]])
+    c = np.array([x, y])
+    def rect(p0, along, length, width):
+        q = [p0 + side * width / 2, p0 + side * width / 2 + along * length,
+             p0 - side * width / 2 + along * length, p0 - side * width / 2]
+        return Polygon([tuple(v) for v in q])
+    body = rect(c - out * JACK_BODY_L / 2, out, JACK_BODY_L + 30, JACK_BODY_W)
+    opening = rect(mouth, out, 30, JACK_OPEN_W)
+    inset = outline.exterior.distance(Point(*mouth))
+    return body, opening, f'差し込み口は基板端から {inset:.2f}mm 内側'
+
 # ---------------------------------------------------------------- スナップ爪の位置
 def tab_sites(cavity, avoid):
     ring = LineString(cavity.exterior.coords)
@@ -230,12 +256,12 @@ def tab_sites(cavity, avoid):
 
 # ---------------------------------------------------------------- 本体
 def build(side):
-    outline, mount, sockets = load_board(side)
+    outline, mount, sockets, jack = load_board(side)
     acrylic = load_acrylic(side)
     assert outline.difference(acrylic).area < 1.0, 'アクリル外形が基板外形を覆っていません'
     cavity = acrylic.buffer(CLR, join_style='mitre')
     outer = cavity.buffer(WALL, join_style='round', quad_segs=8)
-    trrs = TRRS_CUT[side]
+    trrs, trrs_open, jack_info = jack_cuts(outline, jack)
 
     body = extrude(outer, 0, WALL_TOP) - extrude(cavity, FLOOR_T, WALL_TOP + 5)
 
@@ -254,9 +280,10 @@ def build(side):
 
     # TRRS ジャックの逃げ (床を貫通 + 壁を基板下面まで開ける)
     body -= extrude(trrs, -1, PCB_Z)
+    body -= extrude(trrs_open, -1, JACK_OPEN_TOP)
 
     # スナップ爪
-    for s, p, t in tab_sites(cavity, trrs.union(USB_ZONE[side])):
+    for s, p, t in tab_sites(cavity, trrs.union(trrs_open).union(USB_ZONE[side])):
         ang = math.degrees(math.atan2(t[1], t[0]))   # 接線方向
         # 内側法線 (外周は反時計回りなので左手側が内側)
         nx, ny = -t[1], t[0]
@@ -281,7 +308,7 @@ def build(side):
     mesh = body.to_mesh()
     tm = trimesh.Trimesh(vertices=mesh.vert_properties[:, :3], faces=mesh.tri_verts, process=True)
     tm.merge_vertices()
-    return tm, dict(mount=len(mount), sockets=len(sockets), tabs=len(tab_sites(cavity, trrs.union(USB_ZONE[side]))))
+    return tm, dict(jack=jack_info, mount=len(mount), sockets=len(sockets), tabs=len(tab_sites(cavity, trrs.union(trrs_open).union(USB_ZONE[side]))))
 
 def main():
     sides = sys.argv[1:] or ['left', 'right']
