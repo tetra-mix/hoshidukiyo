@@ -1370,15 +1370,15 @@
 			(uuid "5744287d-d756-4fea-8d38-22016185ab99")
 		)
 		(embedded_fonts no)
-		(model "/Users/danny/Documents/proj/custom-keyboard/kicad-libs/3d_models/ArduinoProMicro.wrl"
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Arduino_Pro_Micro_Socketed.step"
 			(offset
-				(xyz -13.96999979 -7.619999886 -5.841999912)
+				(xyz 0 0 0)
 			)
 			(scale
-				(xyz 0.395 0.395 0.395)
+				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 90 180 180)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -1710,6 +1710,17 @@
 			(uuid "0c1b7556-4889-4a30-85d3-d3ca4aa732b1")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -2039,6 +2050,17 @@
 			(uuid "32d057a3-11ea-4b98-841a-525921146684")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
@@ -2474,6 +2496,17 @@
 			(uuid "318b2f87-737c-4d51-9868-cc6e92c7e469")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -2803,6 +2836,17 @@
 			(uuid "ba36a5e5-a23c-4f2f-9dcd-7fc352c6996d")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -3152,6 +3196,29 @@
 			(uuid "dfa67adf-299b-45a3-96e9-34e79e1f68e3")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
@@ -3487,6 +3554,17 @@
 			(uuid "3fa22fff-d9fe-43e2-afdf-483c9efc5a1e")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:LED_SK6812MINI-E_BL"
 		(layer "F.Cu")
@@ -3722,6 +3800,17 @@
 			(uuid "67ef4927-052b-40fc-8908-e9ad983f3926")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -4051,6 +4140,17 @@
 			(uuid "95aaa73a-6163-475d-ba17-86527ef24b26")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -4400,6 +4500,29 @@
 			(uuid "fa5ad497-ecbf-45f0-a1c5-5717cc33a78c")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -4749,6 +4872,29 @@
 			(uuid "5ec31920-7b64-4d50-83e6-bc2f07534451")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
@@ -5198,6 +5344,29 @@
 			(uuid "3e327e51-f49d-428f-a0a0-2ac0e62160e1")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:LED_SK6812MINI-E_BL"
 		(layer "F.Cu")
@@ -5433,6 +5602,17 @@
 			(uuid "38b1225b-043f-4a1f-a732-e2884cd49498")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -5782,6 +5962,29 @@
 			(uuid "9210f07f-7fbc-4e00-ad44-b09562f95595")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -6131,6 +6334,29 @@
 			(uuid "7fc49efd-b146-411d-bcf3-6ee064242171")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:LED_SK6812MINI-E_BL"
 		(layer "F.Cu")
@@ -6366,6 +6592,17 @@
 			(uuid "0ff36d08-7cac-468a-8169-6b97912ade1b")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -6715,6 +6952,29 @@
 			(uuid "e27a9a96-d6ac-403f-93e1-81a4a8a7097b")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -7064,6 +7324,29 @@
 			(uuid "13d4d6ad-768f-43f8-b7d5-ca5399112444")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
@@ -7594,6 +7877,17 @@
 			(uuid "4a4e5ec7-f5d7-432b-9bb4-d432ee74e8ba")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:LED_SK6812MINI-E_BL"
 		(layer "F.Cu")
@@ -7829,6 +8123,17 @@
 			(uuid "f9819653-3920-4277-91f0-d59e27b29050")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -8178,6 +8483,29 @@
 			(uuid "b980ce0c-82ea-4aaa-8241-fbfd8cc92fdf")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
@@ -8627,6 +8955,29 @@
 			(uuid "b54eada3-44b2-4091-9ec1-d5b5f34466de")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -8956,6 +9307,17 @@
 			(uuid "48045669-5b15-4fd6-a936-5768ea0de97e")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:LED_SK6812MINI-E_BL"
 		(layer "F.Cu")
@@ -9191,6 +9553,17 @@
 			(uuid "4ff8a42f-a2e5-4996-ac6b-7cd7b98c9aa0")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Battery_BMP_2pin"
 		(layer "F.Cu")
@@ -9271,6 +9644,17 @@
 			(uuid "49318499-741a-4018-b351-dadc05ac3789")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 1.544 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -9600,6 +9984,17 @@
 			(uuid "242898a9-06ff-4360-8f5f-230a5d145cdf")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -9949,6 +10344,29 @@
 			(uuid "4f90e586-50f4-407e-91a6-a35fdf1cd983")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -10278,6 +10696,17 @@
 			(uuid "95e9bdc9-d035-427a-b0d1-3e269ec27417")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
@@ -10728,6 +11157,29 @@
 			(uuid "626a9081-e006-42e0-b0e5-e26727435de5")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -11077,6 +11529,29 @@
 			(uuid "4d8bf54a-6294-4f77-93b0-97d8fa2bcdb0")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -11406,6 +11881,17 @@
 			(uuid "020afeaa-25a6-404c-b323-5885633c644d")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -11755,6 +12241,29 @@
 			(uuid "57c7918a-0c22-4500-833c-4e1464c7c9b7")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
@@ -12089,6 +12598,17 @@
 			(uuid "b8c945ca-9691-4616-ad6f-9cd040b8f4fd")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -12418,6 +12938,17 @@
 			(uuid "0e35d4e8-0c19-4f77-b081-e5d52fe81b17")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -12767,6 +13298,29 @@
 			(uuid "96f8dcbf-5897-4ff7-ac27-0ea68d0a2643")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -13096,6 +13650,17 @@
 			(uuid "5722deae-ada7-41e4-b1c4-723238d31202")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:LED_SK6812MINI-E_BL"
 		(layer "F.Cu")
@@ -13331,6 +13896,17 @@
 			(uuid "cad7ff8f-6f81-4220-807b-b8c6fa298fe4")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
@@ -13962,6 +14538,17 @@
 			(uuid "432bfacb-087f-4048-bc85-a324f19e5208")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:LED_SK6812MINI-E_BL"
 		(layer "F.Cu")
@@ -14197,6 +14784,17 @@
 			(uuid "bd1937d3-9fcb-46a1-b144-7cca3ed665a2")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:LED_SK6812MINI-E_BL"
 		(layer "F.Cu")
@@ -14432,6 +15030,17 @@
 			(uuid "8034dfd2-af2d-44b4-9ba1-e6a68c36b02b")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:LED_SK6812MINI-E_BL"
 		(layer "F.Cu")
@@ -14667,6 +15276,17 @@
 			(uuid "bd4fa551-f5da-4509-aa10-4899ce6805f8")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -15016,6 +15636,29 @@
 			(uuid "e81c4581-2c6d-4288-b4fa-5eacc91722e3")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
@@ -15445,6 +16088,17 @@
 			(uuid "e5e31957-ed04-40ce-86b5-6b32c3541e7f")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -15774,6 +16428,17 @@
 			(uuid "e04a7c5e-634d-49e5-847f-e85ffee300bd")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -16103,6 +16768,17 @@
 			(uuid "a489a3c0-db49-4265-a19c-28fc660b5fdb")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
@@ -16632,6 +17308,17 @@
 			(uuid "ee15713d-8452-4615-976e-edacc263f165")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -16981,6 +17668,29 @@
 			(uuid "82006e0b-2f96-423b-bd3f-9bcfea805217")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
@@ -17410,6 +18120,17 @@
 			(uuid "4ee78567-2663-409a-a6bb-5e9be0b697d0")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "hoshidukiyo:XCL103"
 		(layer "F.Cu")
@@ -17626,6 +18347,17 @@
 			(uuid "5030f2d1-e05f-4042-8472-c8b7902299ef")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Module_XCL103.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
@@ -18217,6 +18949,17 @@
 			(uuid "89ace684-bdb2-45fc-ab92-3541f56e00d7")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
@@ -18646,6 +19389,17 @@
 			(uuid "a0f2df56-e1d7-4c78-8a4b-876f08550145")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -18995,6 +19749,29 @@
 			(uuid "82090861-8718-4541-b63b-4fa57a8e1b6c")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -19344,6 +20121,29 @@
 			(uuid "b2e04fa8-bcfb-46dd-be40-0854d8301d29")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
@@ -19873,6 +20673,17 @@
 			(uuid "9adbce62-4e7b-48d0-918e-eb8d1367fbcf")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:LED_SK6812MINI-E_BL"
 		(layer "F.Cu")
@@ -20108,6 +20919,17 @@
 			(uuid "99d3395c-302b-4403-a751-f3328b8aca47")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:TRRS_MJ-4PP-9"
 		(layer "F.Cu")
@@ -20273,15 +21095,15 @@
 			(uuid "f03841a5-358c-4742-b5b3-c9d1bf516751")
 		)
 		(embedded_fonts no)
-		(model "../../../../../../Users/pluis/Documents/Magic Briefcase/Documents/KiCad/3d/AB2_TRS_3p5MM_PTH.wrl"
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Jack_3.5mm_MJ-4PP-9.step"
 			(offset
 				(xyz 0 0 0)
 			)
 			(scale
-				(xyz 0.42 0.42 0.42)
+				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 90)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -20613,6 +21435,17 @@
 			(uuid "c4a4e125-7574-4788-aec1-ba4647206430")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
@@ -21051,6 +21884,29 @@
 			(uuid "163e41a7-3684-4917-be4b-7474562682fa")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -21380,6 +22236,17 @@
 			(uuid "d2f752f4-838e-4ce0-b67f-ba5ed58cd258")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:LED_SK6812MINI-E_BL"
 		(layer "F.Cu")
@@ -21615,6 +22482,17 @@
 			(uuid "4de933c9-4049-4513-b822-2fab54d499aa")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:LED_SK6812MINI-E_BL"
 		(layer "F.Cu")
@@ -21849,6 +22727,17 @@
 			(uuid "bb5acd18-702e-4814-b017-20955ee8dc53")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -22198,6 +23087,29 @@
 			(uuid "7bdca3ae-3f12-4002-b997-c6c6aba947a1")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Button_Switch_THT:SW_Slide-03_Wuerth-WS-SLTV_10x2.5x6.4_P2.54mm"
 		(layer "F.Cu")
@@ -22697,6 +23609,29 @@
 			(uuid "894cfd9f-dcde-437c-970a-a25cefc0ad14")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:LED_SK6812MINI-E_BL"
 		(layer "F.Cu")
@@ -22932,6 +23867,17 @@
 			(uuid "a75c85aa-d58b-4d8c-bc72-8d1a10ef73a3")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -23281,6 +24227,29 @@
 			(uuid "8bf1a677-d050-4604-80ac-67ecf47f9333")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:LED_SK6812MINI-E_BL"
 		(layer "F.Cu")
@@ -23516,6 +24485,17 @@
 			(uuid "fdafc1c3-0e07-4d6b-9268-7d69292bdc85")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -23845,6 +24825,17 @@
 			(uuid "6cbfbdc6-f3d7-4830-aedc-3de898cbd0c5")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1.5u"
 		(layer "F.Cu")
@@ -24174,6 +25165,29 @@
 			(uuid "8af36593-8c50-4949-bee7-99c30a261f34")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1.5u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -24523,6 +25537,29 @@
 			(uuid "608d2dcd-945c-4f19-a820-443e13fa62f9")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -24872,6 +25909,29 @@
 			(uuid "40578a0b-ec31-49bd-a70d-c8f9aaf2eb34")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -25201,6 +26261,17 @@
 			(uuid "6e4dd584-1716-4162-8103-971c64830e42")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -25550,6 +26621,29 @@
 			(uuid "90653b3d-9624-4716-b895-0f9f2e88e58c")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
@@ -25885,6 +26979,17 @@
 			(uuid "174c804a-c5b0-49e6-a6cd-07052bc0e342")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:LED_SK6812MINI-E_BL"
 		(layer "F.Cu")
@@ -26120,6 +27225,17 @@
 			(uuid "d77cacbb-d63c-4f80-a35d-62f7e7cfaf79")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -26449,6 +27565,17 @@
 			(uuid "e07349d8-d7de-4d8e-bc5c-9da082f85474")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
@@ -26784,6 +27911,17 @@
 			(uuid "6eba6dd3-db2b-4ef3-ba6c-af3ddd349338")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -27113,6 +28251,17 @@
 			(uuid "741b975d-feff-4353-9dbf-126b1df77986")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -27442,6 +28591,17 @@
 			(uuid "b6f4fa7b-13a9-4eb8-8848-89f1a7f316e8")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -27771,6 +28931,17 @@
 			(uuid "19bef55b-63a6-4e78-9412-082479ef7186")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -28100,6 +29271,17 @@
 			(uuid "730c6820-408b-4b1c-9bdf-0eccdc228273")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -28449,6 +29631,29 @@
 			(uuid "3775ff60-9d3c-485f-8d68-196abc25e0cf")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -28778,6 +29983,17 @@
 			(uuid "0fff41d2-b60b-446e-983f-9b91547d9a65")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -29107,6 +30323,17 @@
 			(uuid "53bf3293-5ad9-473f-8c15-c11999566856")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -29456,6 +30683,29 @@
 			(uuid "704bbf07-3c91-4f67-8582-34d786990ee5")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -29805,6 +31055,29 @@
 			(uuid "9b80359b-0fad-4bce-ae5a-5e29615846bf")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -30154,6 +31427,29 @@
 			(uuid "9a42ab0e-0382-43e0-b651-1783743bd1ea")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
@@ -30683,6 +31979,17 @@
 			(uuid "44bff758-d923-4bef-93e6-c13de4438b5c")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:LED_SK6812MINI-E_BL"
 		(layer "F.Cu")
@@ -30918,6 +32225,17 @@
 			(uuid "2ae30f1c-751b-4a5c-8b84-7042b1c2ec02")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/LED_SK6812MINI-E_Reverse.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -31267,6 +32585,29 @@
 			(uuid "4ca8c0d0-3f71-4ea9-ad99-f11d00d4703d")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -31596,6 +32937,17 @@
 			(uuid "38c3906b-6457-4a66-ac06-19e2d31db360")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -31925,6 +33277,17 @@
 			(uuid "73497e17-2f3b-4cb9-91dd-121df1c625f4")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -32274,6 +33637,29 @@
 			(uuid "4a9bf54f-b788-4675-9c1f-621965d1fe0d")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:Diode_TH_SMD_double"
 		(layer "F.Cu")
@@ -32603,6 +33989,17 @@
 			(uuid "a80f3ff3-30ba-41c4-aba0-e58873c3d74f")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -32952,6 +34349,29 @@
 			(uuid "2078ab1b-2081-4178-b7f3-9bb26e29ded6")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_SW:CherryMX_Hotswap_1u"
 		(layer "F.Cu")
@@ -33301,6 +34721,29 @@
 			(uuid "14183d70-4273-4e94-9c6c-e137f15d545a")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/MX_Switch_Kailh_Hotswap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/Keycap_1u.step"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
@@ -33738,6 +35181,17 @@
 			(uuid "5ab4fb16-94dc-4115-8bbb-e0e87e265de7")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "kbd_Parts:ResetSW"
 		(layer "B.Cu")
@@ -33892,6 +35346,17 @@
 			(uuid "1d6c8ae8-be8b-49ac-bb84-ba44bbcff593")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/SW_Tactile_6x3.5mm_2P_Rear.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
 		(layer "B.Cu")
