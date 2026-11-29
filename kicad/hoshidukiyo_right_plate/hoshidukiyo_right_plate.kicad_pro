@@ -533,7 +533,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "../dxf/",
+      "plot": "../../dxf/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "../step/hoshidukiyo_right.step",

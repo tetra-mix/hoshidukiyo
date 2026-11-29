@@ -3,7 +3,7 @@
 
 KiCad 公式ライブラリにない部品を、データシートの代表寸法から簡略形状で作ります。
   pip install cadquery-ocp
-  python3 3dmodels/gen_models.py
+  python3 kicad/lib/3dmodels/gen_models.py
 
 座標は KiCad の 3D モデルの決まりどおり: 原点 = フットプリント原点, z=0 が基板の表面 (F.Cu),
 基板の裏面は z=-1.6, モデルの +y はフットプリントの -y (上向き)。

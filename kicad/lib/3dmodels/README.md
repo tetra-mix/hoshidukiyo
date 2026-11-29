@@ -1,7 +1,7 @@
 # 3D モデル
 
-基板 (`hoshidukiyo_left/right.kicad_pcb`) の全部品に 3D モデルを割り当てています。
-パスは `${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/...` なので、リポジトリをどこに置いても KiCad の 3D ビューアで表示されます。
+基板 (`kicad/hoshidukiyo_left/right.kicad_pcb`) の全部品に 3D モデルを割り当てています。
+パスは `${KIPRJMOD}/../lib/3dmodels/hoshidukiyo.3dshapes/...` なので、リポジトリをどこに置いても KiCad の 3D ビューアで表示されます。
 
 | 部品 | モデル | 出どころ |
 |---|---|---|

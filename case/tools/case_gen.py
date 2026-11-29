@@ -6,8 +6,8 @@
 回路・基板は変更しません。
 
   pip install numpy shapely trimesh manifold3d ezdxf
-  python3 3DCase/tools/case_gen.py            # 左右とも生成
-  python3 3DCase/tools/case_gen.py left       # 片側だけ
+  python3 case/tools/case_gen.py            # 左右とも生成
+  python3 case/tools/case_gen.py left       # 片側だけ
 
 座標は旧 vr3.x の STL と同じ (x = KiCad x, y = -KiCad y, z = 上)。
 z=0 が筐体の底面です。
@@ -100,7 +100,7 @@ def _arc_pts(s, m, e, n=24):
     return [(ux + r*math.cos(a1+span*i/n), uy + r*math.sin(a1+span*i/n)) for i in range(n+1)]
 
 def load_board(side):
-    path = os.path.join(ROOT, f'hoshidukiyo_{side}', f'hoshidukiyo_{side}.kicad_pcb')
+    path = os.path.join(ROOT, 'kicad', f'hoshidukiyo_{side}', f'hoshidukiyo_{side}.kicad_pcb')
     t = _parse(open(path, encoding='utf-8').read())
     segs = []
     for g in t:
@@ -312,7 +312,7 @@ def build(side):
 
 def main():
     sides = sys.argv[1:] or ['left', 'right']
-    outdir = os.path.join(ROOT, '3DCase', 'vr4.0')
+    outdir = os.path.join(ROOT, 'case', 'vr4.0')
     os.makedirs(outdir, exist_ok=True)
     for side in sides:
         tm, info = build(side)

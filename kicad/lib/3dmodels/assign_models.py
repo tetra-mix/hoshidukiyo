@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """基板ファイルの各フットプリントに 3D モデルを割り当てる (配線・回路は変更しない)
 
-  python3 3dmodels/assign_models.py
+  python3 kicad/lib/3dmodels/assign_models.py
 """
 import os, re
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-D = '${KIPRJMOD}/../3dmodels/hoshidukiyo.3dshapes/'
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))  # kicad/
+D = '${KIPRJMOD}/../lib/3dmodels/hoshidukiyo.3dshapes/'
 
 # フットプリント → [(モデル, offset(xyz), rotate(xyz), hide)]
 # offset はモデル座標 (y 上向き)

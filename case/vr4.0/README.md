@@ -1,7 +1,7 @@
 # 筐体 vr4.0（ネジなし・スナップフィット）
 
 回路と基板には手を加えず、筐体側だけでネジを使わずに固定できるようにした版です。
-STL は `3DCase/tools/case_gen.py` で、アクリル外形（`dxf/*_comp_dxf.dxf`）と KiCad の基板データから生成しています。
+STL は `case/tools/case_gen.py` で、アクリル外形（`dxf/*_comp_dxf.dxf`）と KiCad の基板データから生成しています。
 
 ## vr3.2 からの変更点
 
@@ -63,7 +63,7 @@ L字プラグは軸のすぐ根元が太いので向きません。ストレー�
 
 ```
 pip install numpy shapely trimesh manifold3d ezdxf
-python3 3DCase/tools/case_gen.py
+python3 case/tools/case_gen.py
 ```
 
 - 爪がきつい・ゆるい → `HOOK`（掛かり量）、`TAB_W`、`SLOT_W`
