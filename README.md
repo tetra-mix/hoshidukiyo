@@ -19,7 +19,7 @@
 ├── dxf/                       アクリル・筐体用の DXF
 ├── case/                      3D プリント筐体
 │   ├── vr4.0/                   現行版（ネジなし）
-│   ├── tools/case_gen.py        vr4.0 の生成スクリプト
+│   └── tools/case_gen.py        vr4.0 の生成スクリプト
 ├── firmware/
 │   ├── qmk/                     QMK（左右）
 │   ├── qmk_right/               QMK（右のみ）
