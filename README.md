@@ -16,10 +16,10 @@
 │       ├── 3dmodels/               3D モデルと生成スクリプト
 │       ├── KiCAD_FootPrint/        Salicylic-acid3 のライブラリ
 │       └── Keebio-Parts.pretty/    Keebio のライブラリ
-├── dxf/                       アクリル・筐体用の DXF
+├── dxf/                       アクリル・筐体用の DXF（穴の調整は dxf/tools/fit_acrylic.py、試し切りは fit_test.dxf）
 ├── case/                      3D プリント筐体
-│   ├── vr4.0/                   現行版（ネジなし）
-│   └── tools/case_gen.py        vr4.0 の生成スクリプト
+│   ├── vr4.1/                   現行版（ネジなし）
+│   └── tools/case_gen.py        vr4.1 の生成スクリプト
 ├── firmware/
 │   ├── qmk/                     QMK（左右）
 │   ├── qmk_right/               QMK（右のみ）
