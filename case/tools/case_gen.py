@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""星月夜 ネジなし筐体ジェネレータ (vr4.0)
+"""星月夜 ネジなし筐体ジェネレータ (vr4.1)
 
 アクリルプレートの外形 (dxf/*_comp_dxf.dxf) と、KiCad の基板データ
 (取付穴・ホットスワップの位置) から、3Dプリント用の筐体 STL を作ります。
@@ -27,7 +27,7 @@ FLOOR_T   = 2.0    # 床の厚さ (旧 4.2)
 PCB_T     = 1.6
 PCB_Z     = 5.6    # 基板の下面の高さ。TRRSジャック(基板裏, 高さ約5.4)が床の抜き穴にちょうど収まる
 ACRYLIC_T = 2.0    # SFC メディアセンター支給アクリル
-CLR       = 0.2    # アクリル外形 (= 基板外形 + 0.4) と内壁のすき間 (片側)
+CLR       = 0.05   # アクリル外形 (= 基板外形 + 0.4) と内壁のすき間 (片側)。レーザーの焼け幅で外形は約0.08小さくなる
 WALL      = 1.2    # 壁の厚さ (旧 1.0)
 POST_R    = 2.0    # 基板を受ける柱の半径
 PIN_R     = 0.85   # 基板の M2 穴 (Φ2.2) に入る位置決めピンの半径
@@ -37,9 +37,11 @@ SOCKET_H  = 1.85   # ホットスワップソケットの高さ
 # スナップ爪
 TAB_W     = 8.0    # 爪の幅
 SLOT_W    = 0.8    # 爪の両側のスリット幅
-HOOK      = 0.9    # 爪が内壁から内側へ出る量 (アクリルに 0.9-CLR=0.7mm 掛かる)
+HOOK      = 0.75   # 爪が内壁から内側へ出る量 (アクリルに 0.75-CLR=0.7mm 掛かる)
 HOOK_H    = 1.4    # 爪の斜面の高さ
-HOOK_CLR  = 0.05   # アクリル上面と爪の下面のすき間
+HOOK_CLR  = 0.03   # アクリル上面と爪の下面のすき間 (受け台とのあいだが ACRYLIC_T + 0.03 になる)
+LEDGE     = 0.35   # 爪の下側の受け台が内側へ出る量 (基板の端とは約 0.1 空く)
+LEDGE_H   = 0.25   # 受け台の水平部分の高さ (その下は 45° の面取り)
 TAB_SPACING = 65.0 # 爪の間隔の目安 (外周に沿って)
 
 PLATE_BOTTOM = PCB_Z + PCB_T + (5.0 - ACRYLIC_T)   # MX: 基板上面からプレート上面まで 5.0
@@ -304,6 +306,10 @@ def build(side):
                (0.0, zb + HOOK_H), (-WALL + 0.02, zb + HOOK_H)]
         hook = prism_xz(pts, TAB_W - 0.4)
         body += place(hook, p.x, p.y, nang)
+        # 受け台 (アクリルを下から受けて、爪とで上下からはさむ。下面は 45° でサポート不要)
+        lp = [(-0.3, PLATE_BOTTOM - LEDGE_H - LEDGE - 0.3), (-0.02, PLATE_BOTTOM - LEDGE_H - LEDGE - 0.02),
+              (LEDGE, PLATE_BOTTOM - LEDGE_H), (LEDGE, PLATE_BOTTOM), (-0.3, PLATE_BOTTOM)]
+        body += place(prism_xz(lp, TAB_W - 0.4), p.x, p.y, nang)
 
     mesh = body.to_mesh()
     tm = trimesh.Trimesh(vertices=mesh.vert_properties[:, :3], faces=mesh.tri_verts, process=True)
@@ -312,11 +318,11 @@ def build(side):
 
 def main():
     sides = sys.argv[1:] or ['left', 'right']
-    outdir = os.path.join(ROOT, 'case', 'vr4.0')
+    outdir = os.path.join(ROOT, 'case', 'vr4.1')
     os.makedirs(outdir, exist_ok=True)
     for side in sides:
         tm, info = build(side)
-        fn = os.path.join(outdir, f'hoshidukiyo_{side}_vr4.0.stl')
+        fn = os.path.join(outdir, f'hoshidukiyo_{side}_vr4.1.stl')
         tm.export(fn)
         print(f'{side}: {fn}  volume={tm.volume/1000:.1f}cm3  size={np.round(tm.extents,1).tolist()} '
               f'watertight={tm.is_watertight} {info}')
